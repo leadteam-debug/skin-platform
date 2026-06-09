@@ -1,0 +1,265 @@
+description: Master schema for SKIN Platform
+enums:
+  InverterType:
+  - central
+  - string
+  - micro
+  ModuleType:
+  - mono_si
+  - poly_si
+  - cdte
+  - cigs
+  MountingType:
+  - fixed_tilt
+  - single_axis
+  - dual_axis
+  QualityFlag:
+  - good
+  - suspect
+  - bad
+  - interpolated
+  - missing
+  SourceName:
+  - pvgis
+  - nsrdb
+  - era5
+  - solargis
+  - user
+  ValidationStatus:
+  - pending
+  - provisional
+  - confident
+  - degraded
+  - conflict
+  - blocked
+models:
+  AssumptionBundle:
+    description: Complete set of project assumptions
+    fields:
+      bundle_id:
+        required: true
+        type: string
+      created_at:
+        required: true
+        type: datetime
+      created_by:
+        default: system
+        required: false
+        type: string
+      description:
+        required: false
+        type: string
+      finance:
+        required: false
+        type: Finance
+      losses:
+        required: true
+        type: Loss
+      site:
+        required: true
+        type: Site
+      technology:
+        required: true
+        type: Technology
+      version:
+        default: 1
+        required: true
+        type: int
+      weather:
+        required: true
+        type: Weather
+      weather_provenance:
+        required: false
+        type: WeatherProvenance
+  Finance:
+    description: Financial assumptions
+    fields:
+      analysis_period_years:
+        default: 20
+        required: false
+        type: int
+      debt_interest:
+        default: 0.08
+        required: false
+        type: float
+      debt_ratio:
+        default: 0.7
+        required: false
+        type: float
+      discount_rate:
+        default: 0.1
+        required: false
+        type: float
+      tax_rate:
+        default: 0.25
+        required: false
+        type: float
+  Loss:
+    description: System loss assumptions
+    fields:
+      availability:
+        default: 0.97
+        required: false
+        type: float
+      degradation_annual:
+        default: 0.005
+        required: false
+        type: float
+      mismatch:
+        default: 0.02
+        required: false
+        type: float
+      shading:
+        default: 0.03
+        required: false
+        type: float
+      soiling:
+        default: 0.02
+        required: false
+        type: float
+      wiring:
+        default: 0.01
+        required: false
+        type: float
+  Site:
+    description: Project location data
+    fields:
+      albedo:
+        default: 0.25
+        required: false
+        type: float
+      elevation:
+        default: 0
+        required: false
+        type: float
+      latitude:
+        max: 90
+        min: -90
+        required: true
+        type: float
+      longitude:
+        max: 180
+        min: -180
+        required: true
+        type: float
+      name:
+        required: true
+        type: string
+      timezone:
+        required: true
+        type: string
+  Technology:
+    description: PV system configuration
+    fields:
+      capacity_dc_mw:
+        min: 0
+        required: true
+        type: float
+      inverter_efficiency:
+        default: 0.96
+        required: false
+        type: float
+      inverter_type:
+        enum: InverterType
+        required: false
+        type: string
+      module_azimuth:
+        default: 180
+        required: false
+        type: float
+      module_tilt:
+        max: 90
+        min: 0
+        required: true
+        type: float
+      module_type:
+        enum: ModuleType
+        required: false
+        type: string
+      mounting_type:
+        enum: MountingType
+        required: false
+        type: string
+      temperature_model:
+        default: sapm
+        enum:
+        - sapm
+        - noct
+        - fuentes
+        required: false
+        type: string
+  Weather:
+    description: Weather data configuration
+    fields:
+      source:
+        enum: SourceName
+        required: false
+        type: string
+      use_clearsky:
+        default: false
+        required: false
+        type: bool
+      year:
+        max: 2030
+        min: 2000
+        required: false
+        type: int
+  WeatherProvenance:
+    description: Weather data reliability metadata
+    fields:
+      consensus_confidence:
+        max: 1
+        min: 0
+        required: true
+        type: float
+      raw_data_hashes:
+        key: string
+        required: false
+        type: map
+        value: string
+      sources_used:
+        items:
+          type: string
+        required: true
+        type: list
+      validation_status:
+        enum: ValidationStatus
+        required: true
+        type: string
+  WeatherRecord:
+    description: Single timestamp weather reading
+    fields:
+      dhi:
+        max: 800
+        min: 0
+        required: true
+        type: float
+      dni:
+        max: 1400
+        min: 0
+        required: true
+        type: float
+      ghi:
+        max: 1400
+        min: 0
+        required: true
+        type: float
+      quality:
+        default: good
+        enum: QualityFlag
+        required: false
+        type: string
+      temp_air:
+        max: 60
+        min: -30
+        required: true
+        type: float
+      timestamp:
+        required: true
+        type: datetime
+      wind_speed:
+        max: 50
+        min: 0
+        required: true
+        type: float
+version: 1.0.0

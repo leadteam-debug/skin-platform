@@ -1,0 +1,47 @@
+{
+  "bundle_id": "namibia_test",
+  "version": 1,
+  "created_at": "2026-05-25 17:04:47.612625",
+  "created_by": "test_user",
+  "description": "Namibia 50MW solar project test bundle",
+  "site": {
+    "name": "Namibia Solar Test",
+    "latitude": -22.57,
+    "longitude": 17.08,
+    "elevation": 1700.0,
+    "timezone": "Africa/Windhoek",
+    "albedo": 0.25
+  },
+  "technology": {
+    "module_type": "mono_si",
+    "module_tilt": 20.0,
+    "module_azimuth": 180.0,
+    "capacity_dc_mw": 50.0,
+    "inverter_type": "string",
+    "inverter_efficiency": 0.96,
+    "mounting_type": "single_axis",
+    "temperature_model": "sapm"
+  },
+  "losses": {
+    "soiling": 0.02,
+    "shading": 0.03,
+    "snow": 0.0,
+    "mismatch": 0.02,
+    "wiring": 0.01,
+    "availability": 0.97,
+    "degradation_annual": 0.005
+  },
+  "weather": {
+    "source": "pvgis",
+    "source_url": null,
+    "year": 2024,
+    "use_clearsky": false
+  },
+  "finance": {
+    "discount_rate": 0.1,
+    "debt_ratio": 0.7,
+    "debt_interest": 0.08,
+    "tax_rate": 0.25,
+    "analysis_period_years": 20
+  }
+}

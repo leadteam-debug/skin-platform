@@ -1,0 +1,5840 @@
+{
+  "metadata": {
+    "explored_at": "2026-05-21T22:48:06.498635",
+    "yamupata_path": "/home/moust/yamupata",
+    "total_files": 64860,
+    "total_python_files": 9680,
+    "total_symbols": 114776,
+    "total_imports": 129484,
+    "total_strings": 499902
+  },
+  "directory_structure": {
+    "Dockerfile.backend": ".backend",
+    "Dockerfile.frontend": ".frontend",
+    "Dockerfile.test": ".test",
+    "Endpoint_Metadata_Query_Engine.py": ".py",
+    "Entity_relationships.sql": ".sql",
+    "GO-LIVE.md": ".md",
+    "Master_Index.sql": ".sql",
+    "README.md": ".md",
+    "__pycache__": {},
+    "analysis": {},
+    "backend": {
+      "__pycache__": {},
+      "app": {},
+      "config": {},
+      "domain": {
+        "__pycache__": {},
+        "ais_providers": {
+          "__pycache__": {}
+        }
+      },
+      "emergentintegrations": {
+        "__pycache__": {},
+        "llm": {
+          "__pycache__": {}
+        },
+        "payments": {
+          "__pycache__": {},
+          "stripe": {
+            "__pycache__": {
+              "...": "truncated"
+            }
+          }
+        }
+      },
+      "infrastructure": {
+        "__pycache__": {},
+        "providers": {
+          "__pycache__": {}
+        }
+      },
+      "middleware": {
+        "__pycache__": {}
+      },
+      "migrations": {},
+      "routers": {
+        "__pycache__": {}
+      },
+      "templates": {
+        "contracts": {},
+        "esia": {},
+        "procurement": {}
+      },
+      "tests": {},
+      "venv": {
+        "bin": {},
+        "include": {
+          "python3.12": {},
+          "site": {
+            "python3.12": {
+              "...": "truncated"
+            }
+          }
+        },
+        "lib": {
+          "python3.12": {
+            "site-packages": {
+              "...": "truncated"
+            }
+          }
+        },
+        "lib64": {
+          "python3.12": {
+            "site-packages": {
+              "...": "truncated"
+            }
+          }
+        }
+      },
+      "yamupata_integrations": {
+        "__pycache__": {},
+        "llm": {
+          "__pycache__": {}
+        },
+        "payments": {
+          "__pycache__": {},
+          "stripe": {
+            "__pycache__": {
+              "...": "truncated"
+            }
+          }
+        }
+      }
+    },
+    "backups": {
+      "backend.demo": {
+        "app": {
+          "api": {
+            "v1": {
+              "...": "truncated"
+            }
+          },
+          "core": {},
+          "models": {},
+          "schemas": {},
+          "services": {
+            "integrations": {
+              "...": "truncated"
+            }
+          },
+          "{api": {
+            "v1": {
+              "...": "truncated"
+            }
+          }
+        },
+        "backend": {
+          "domain": {
+            "ais_providers": {
+              "...": "truncated"
+            }
+          },
+          "infrastructure": {
+            "providers": {
+              "...": "truncated"
+            }
+          },
+          "middleware": {},
+          "migrations": {},
+          "routers": {},
+          "templates": {
+            "contracts": {
+              "...": "truncated"
+            },
+            "esia": {
+              "...": "truncated"
+            },
+            "procurement": {
+              "...": "truncated"
+            }
+          },
+          "tests": {}
+        }
+      },
+      "backend_backup_20260329_214709": {
+        "domain": {
+          "ais_providers": {}
+        },
+        "infrastructure": {
+          "providers": {}
+        },
+        "middleware": {},
+        "migrations": {},
+        "routers": {},
+        "templates": {
+          "contracts": {},
+          "esia": {},
+          "procurement": {}
+        },
+        "tests": {}
+      },
+      "frontend_backup_20260329_214710": {
+        "plugins": {
+          "health-check": {}
+        },
+        "public": {},
+        "src": {
+          "components": {
+            "Layout": {
+              "...": "truncated"
+            },
+            "ui": {
+              "...": "truncated"
+            }
+          },
+          "context": {},
+          "hooks": {},
+          "lib": {},
+          "pages": {}
+        }
+      },
+      "routers_backup.20260329_214710": {}
+    },
+    "deepseek_python_20260319_109b09.py": ".py",
+    "deepseek_python_20260319_7be59c.py": ".py",
+    "deploy-selfhosted.sh": ".sh",
+    "deploy-yamupata-free.sh": ".sh",
+    "deploy_intelligence.py": ".py",
+    "deploy_intelligence.sh": ".sh",
+    "deploy_intelligence_fixed.py": ".py",
+    "docker": {},
+    "docker-compose.backup.20260317_155904.yml": ".yml",
+    "docker-compose.prod.yml": ".yml",
+    "docker-compose.yml": ".yml",
+    "docker-compose.yml.new": ".new",
+    "docs": {},
+    "edge-node": {},
+    "frontend": {
+      "plugins": {
+        "health-check": {}
+      },
+      "public": {},
+      "src": {
+        "components": {
+          "Layout": {},
+          "ui": {}
+        },
+        "context": {},
+        "hooks": {},
+        "lib": {},
+        "pages": {}
+      }
+    },
+    "governance_test.py": ".py",
+    "infra": {
+      "k8s": {
+        "base": {}
+      },
+      "terraform": {}
+    },
+    "integration_test.py": ".py",
+    "integration_test.py.backup": ".backup",
+    "intelligence_attributes.sql": ".sql",
+    "logs": {},
+    "monitoring": {
+      "grafana": {
+        "dashboards": {},
+        "provisioning": {}
+      },
+      "prometheus": {}
+    },
+    "mosquitto.conf": ".conf",
+    "nginx.conf": ".conf",
+    "package-lock.json": ".json",
+    "scripts": {},
+    "services": {
+      "ais-ingestor": {},
+      "intelligence": {
+        "jobs": {}
+      },
+      "intelligence-metadata": {
+        "jobs": {}
+      }
+    },
+    "setup_staging.py": ".py",
+    "setup_staging1.py": ".py",
+    "sql": {
+      "intelligence": {}
+    },
+    "update_ports.py": ".py",
+    "venv": {
+      "bin": {},
+      "include": {
+        "python3.12": {}
+      },
+      "lib": {
+        "python3.12": {
+          "site-packages": {
+            "__pycache__": {
+              "...": "truncated"
+            },
+            "_yaml": {
+              "...": "truncated"
+            },
+            "aiohappyeyeballs": {
+              "...": "truncated"
+            },
+            "aiohappyeyeballs-2.6.1.dist-info": {
+              "...": "truncated"
+            },
+            "aiohttp": {
+              "...": "truncated"
+            },
+            "aiohttp-3.13.4.dist-info": {
+              "...": "truncated"
+            },
+            "aiosignal": {
+              "...": "truncated"
+            },
+            "aiosignal-1.4.0.dist-info": {
+              "...": "truncated"
+            },
+            "annotated_doc": {
+              "...": "truncated"
+            },
+            "annotated_doc-0.0.4.dist-info": {
+              "...": "truncated"
+            },
+            "annotated_types": {
+              "...": "truncated"
+            },
+            "annotated_types-0.7.0.dist-info": {
+              "...": "truncated"
+            },
+            "anyio": {
+              "...": "truncated"
+            },
+            "anyio-4.13.0.dist-info": {
+              "...": "truncated"
+            },
+            "attr": {
+              "...": "truncated"
+            },
+            "attrs": {
+              "...": "truncated"
+            },
+            "attrs-26.1.0.dist-info": {
+              "...": "truncated"
+            },
+            "bson": {
+              "...": "truncated"
+            },
+            "certifi": {
+              "...": "truncated"
+            },
+            "certifi-2026.2.25.dist-info": {
+              "...": "truncated"
+            },
+            "charset_normalizer": {
+              "...": "truncated"
+            },
+            "charset_normalizer-3.4.6.dist-info": {
+              "...": "truncated"
+            },
+            "distro": {
+              "...": "truncated"
+            },
+            "distro-1.9.0.dist-info": {
+              "...": "truncated"
+            },
+            "dns": {
+              "...": "truncated"
+            },
+            "dnspython-2.8.0.dist-info": {
+              "...": "truncated"
+            },
+            "fastapi": {
+              "...": "truncated"
+            },
+            "fastapi-0.135.2.dist-info": {
+              "...": "truncated"
+            },
+            "frozenlist": {
+              "...": "truncated"
+            },
+            "frozenlist-1.8.0.dist-info": {
+              "...": "truncated"
+            },
+            "gridfs": {
+              "...": "truncated"
+            },
+            "h11": {
+              "...": "truncated"
+            },
+            "h11-0.16.0.dist-info": {
+              "...": "truncated"
+            },
+            "httpcore": {
+              "...": "truncated"
+            },
+            "httpcore-1.0.9.dist-info": {
+              "...": "truncated"
+            },
+            "httpx": {
+              "...": "truncated"
+            },
+            "httpx-0.28.1.dist-info": {
+              "...": "truncated"
+            },
+            "idna": {
+              "...": "truncated"
+            },
+            "idna-3.11.dist-info": {
+              "...": "truncated"
+            },
+            "jiter": {
+              "...": "truncated"
+            },
+            "jiter-0.13.0.dist-info": {
+              "...": "truncated"
+            },
+            "jsonpatch-1.33.dist-info": {
+              "...": "truncated"
+            },
+            "jsonpointer-3.1.1.dist-info": {
+              "...": "truncated"
+            },
+            "langchain": {
+              "...": "truncated"
+            },
+            "langchain-1.2.13.dist-info": {
+              "...": "truncated"
+            },
+            "langchain_core": {
+              "...": "truncated"
+            },
+            "langchain_core-1.2.23.dist-info": {
+              "...": "truncated"
+            },
+            "langgraph": {
+              "...": "truncated"
+            },
+            "langgraph-1.1.3.dist-info": {
+              "...": "truncated"
+            },
+            "langgraph_checkpoint-4.0.1.dist-info": {
+              "...": "truncated"
+            },
+            "langgraph_prebuilt-1.0.8.dist-info": {
+              "...": "truncated"
+            },
+            "langgraph_sdk": {
+              "...": "truncated"
+            },
+            "langgraph_sdk-0.3.12.dist-info": {
+              "...": "truncated"
+            },
+            "langsmith": {
+              "...": "truncated"
+            },
+            "langsmith-0.7.22.dist-info": {
+              "...": "truncated"
+            },
+            "motor": {
+              "...": "truncated"
+            },
+            "motor-3.7.1.dist-info": {
+              "...": "truncated"
+            },
+            "multidict": {
+              "...": "truncated"
+            },
+            "multidict-6.7.1.dist-info": {
+              "...": "truncated"
+            },
+            "openai": {
+              "...": "truncated"
+            },
+            "openai-2.30.0.dist-info": {
+              "...": "truncated"
+            },
+            "orjson": {
+              "...": "truncated"
+            },
+            "orjson-3.11.7.dist-info": {
+              "...": "truncated"
+            },
+            "ormsgpack": {
+              "...": "truncated"
+            },
+            "ormsgpack-1.12.2.dist-info": {
+              "...": "truncated"
+            },
+            "packaging": {
+              "...": "truncated"
+            },
+            "packaging-26.0.dist-info": {
+              "...": "truncated"
+            },
+            "pip": {
+              "...": "truncated"
+            },
+            "pip-24.0.dist-info": {
+              "...": "truncated"
+            },
+            "propcache": {
+              "...": "truncated"
+            },
+            "propcache-0.4.1.dist-info": {
+              "...": "truncated"
+            },
+            "pydantic": {
+              "...": "truncated"
+            },
+            "pydantic-2.12.5.dist-info": {
+              "...": "truncated"
+            },
+            "pydantic_core": {
+              "...": "truncated"
+            },
+            "pydantic_core-2.41.5.dist-info": {
+              "...": "truncated"
+            },
+            "pymongo": {
+              "...": "truncated"
+            },
+            "pymongo-4.16.0.dist-info": {
+              "...": "truncated"
+            },
+            "pyyaml-6.0.3.dist-info": {
+              "...": "truncated"
+            },
+            "redis": {
+              "...": "truncated"
+            },
+            "redis-7.4.0.dist-info": {
+              "...": "truncated"
+            },
+            "requests": {
+              "...": "truncated"
+            },
+            "requests-2.33.0.dist-info": {
+              "...": "truncated"
+            },
+            "requests_toolbelt": {
+              "...": "truncated"
+            },
+            "requests_toolbelt-1.0.0.dist-info": {
+              "...": "truncated"
+            },
+            "sniffio": {
+              "...": "truncated"
+            },
+            "sniffio-1.3.1.dist-info": {
+              "...": "truncated"
+            },
+            "starlette": {
+              "...": "truncated"
+            },
+            "starlette-1.0.0.dist-info": {
+              "...": "truncated"
+            },
+            "stripe": {
+              "...": "truncated"
+            },
+            "stripe-15.0.0.dist-info": {
+              "...": "truncated"
+            },
+            "tenacity": {
+              "...": "truncated"
+            },
+            "tenacity-9.1.4.dist-info": {
+              "...": "truncated"
+            },
+            "tqdm": {
+              "...": "truncated"
+            },
+            "tqdm-4.67.3.dist-info": {
+              "...": "truncated"
+            },
+            "typing_extensions-4.15.0.dist-info": {
+              "...": "truncated"
+            },
+            "typing_inspection": {
+              "...": "truncated"
+            },
+            "typing_inspection-0.4.2.dist-info": {
+              "...": "truncated"
+            },
+            "urllib3": {
+              "...": "truncated"
+            },
+            "urllib3-2.6.3.dist-info": {
+              "...": "truncated"
+            },
+            "uuid_utils": {
+              "...": "truncated"
+            },
+            "uuid_utils-0.14.1.dist-info": {
+              "...": "truncated"
+            },
+            "xxhash": {
+              "...": "truncated"
+            },
+            "xxhash-3.6.0.dist-info": {
+              "...": "truncated"
+            },
+            "yaml": {
+              "...": "truncated"
+            },
+            "yamupata_integrations-0.1.0.dist-info": {
+              "...": "truncated"
+            },
+            "yarl": {
+              "...": "truncated"
+            },
+            "yarl-1.23.0.dist-info": {
+              "...": "truncated"
+            },
+            "zstandard": {
+              "...": "truncated"
+            },
+            "zstandard-0.25.0.dist-info": {
+              "...": "truncated"
+            }
+          }
+        }
+      },
+      "lib64": {
+        "python3.12": {
+          "site-packages": {
+            "__pycache__": {
+              "...": "truncated"
+            },
+            "_yaml": {
+              "...": "truncated"
+            },
+            "aiohappyeyeballs": {
+              "...": "truncated"
+            },
+            "aiohappyeyeballs-2.6.1.dist-info": {
+              "...": "truncated"
+            },
+            "aiohttp": {
+              "...": "truncated"
+            },
+            "aiohttp-3.13.4.dist-info": {
+              "...": "truncated"
+            },
+            "aiosignal": {
+              "...": "truncated"
+            },
+            "aiosignal-1.4.0.dist-info": {
+              "...": "truncated"
+            },
+            "annotated_doc": {
+              "...": "truncated"
+            },
+            "annotated_doc-0.0.4.dist-info": {
+              "...": "truncated"
+            },
+            "annotated_types": {
+              "...": "truncated"
+            },
+            "annotated_types-0.7.0.dist-info": {
+              "...": "truncated"
+            },
+            "anyio": {
+              "...": "truncated"
+            },
+            "anyio-4.13.0.dist-info": {
+              "...": "truncated"
+            },
+            "attr": {
+              "...": "truncated"
+            },
+            "attrs": {
+              "...": "truncated"
+            },
+            "attrs-26.1.0.dist-info": {
+              "...": "truncated"
+            },
+            "bson": {
+              "...": "truncated"
+            },
+            "certifi": {
+              "...": "truncated"
+            },
+            "certifi-2026.2.25.dist-info": {
+              "...": "truncated"
+            },
+            "charset_normalizer": {
+              "...": "truncated"
+            },
+            "charset_normalizer-3.4.6.dist-info": {
+              "...": "truncated"
+            },
+            "distro": {
+              "...": "truncated"
+            },
+            "distro-1.9.0.dist-info": {
+              "...": "truncated"
+            },
+            "dns": {
+              "...": "truncated"
+            },
+            "dnspython-2.8.0.dist-info": {
+              "...": "truncated"
+            },
+            "fastapi": {
+              "...": "truncated"
+            },
+            "fastapi-0.135.2.dist-info": {
+              "...": "truncated"
+            },
+            "frozenlist": {
+              "...": "truncated"
+            },
+            "frozenlist-1.8.0.dist-info": {
+              "...": "truncated"
+            },
+            "gridfs": {
+              "...": "truncated"
+            },
+            "h11": {
+              "...": "truncated"
+            },
+            "h11-0.16.0.dist-info": {
+              "...": "truncated"
+            },
+            "httpcore": {
+              "...": "truncated"
+            },
+            "httpcore-1.0.9.dist-info": {
+              "...": "truncated"
+            },
+            "httpx": {
+              "...": "truncated"
+            },
+            "httpx-0.28.1.dist-info": {
+              "...": "truncated"
+            },
+            "idna": {
+              "...": "truncated"
+            },
+            "idna-3.11.dist-info": {
+              "...": "truncated"
+            },
+            "jiter": {
+              "...": "truncated"
+            },
+            "jiter-0.13.0.dist-info": {
+              "...": "truncated"
+            },
+            "jsonpatch-1.33.dist-info": {
+              "...": "truncated"
+            },
+            "jsonpointer-3.1.1.dist-info": {
+              "...": "truncated"
+            },
+            "langchain": {
+              "...": "truncated"
+            },
+            "langchain-1.2.13.dist-info": {
+              "...": "truncated"
+            },
+            "langchain_core": {
+              "...": "truncated"
+            },
+            "langchain_core-1.2.23.dist-info": {
+              "...": "truncated"
+            },
+            "langgraph": {
+              "...": "truncated"
+            },
+            "langgraph-1.1.3.dist-info": {
+              "...": "truncated"
+            },
+            "langgraph_checkpoint-4.0.1.dist-info": {
+              "...": "truncated"
+            },
+            "langgraph_prebuilt-1.0.8.dist-info": {
+              "...": "truncated"
+            },
+            "langgraph_sdk": {
+              "...": "truncated"
+            },
+            "langgraph_sdk-0.3.12.dist-info": {
+              "...": "truncated"
+            },
+            "langsmith": {
+              "...": "truncated"
+            },
+            "langsmith-0.7.22.dist-info": {
+              "...": "truncated"
+            },
+            "motor": {
+              "...": "truncated"
+            },
+            "motor-3.7.1.dist-info": {
+              "...": "truncated"
+            },
+            "multidict": {
+              "...": "truncated"
+            },
+            "multidict-6.7.1.dist-info": {
+              "...": "truncated"
+            },
+            "openai": {
+              "...": "truncated"
+            },
+            "openai-2.30.0.dist-info": {
+              "...": "truncated"
+            },
+            "orjson": {
+              "...": "truncated"
+            },
+            "orjson-3.11.7.dist-info": {
+              "...": "truncated"
+            },
+            "ormsgpack": {
+              "...": "truncated"
+            },
+            "ormsgpack-1.12.2.dist-info": {
+              "...": "truncated"
+            },
+            "packaging": {
+              "...": "truncated"
+            },
+            "packaging-26.0.dist-info": {
+              "...": "truncated"
+            },
+            "pip": {
+              "...": "truncated"
+            },
+            "pip-24.0.dist-info": {
+              "...": "truncated"
+            },
+            "propcache": {
+              "...": "truncated"
+            },
+            "propcache-0.4.1.dist-info": {
+              "...": "truncated"
+            },
+            "pydantic": {
+              "...": "truncated"
+            },
+            "pydantic-2.12.5.dist-info": {
+              "...": "truncated"
+            },
+            "pydantic_core": {
+              "...": "truncated"
+            },
+            "pydantic_core-2.41.5.dist-info": {
+              "...": "truncated"
+            },
+            "pymongo": {
+              "...": "truncated"
+            },
+            "pymongo-4.16.0.dist-info": {
+              "...": "truncated"
+            },
+            "pyyaml-6.0.3.dist-info": {
+              "...": "truncated"
+            },
+            "redis": {
+              "...": "truncated"
+            },
+            "redis-7.4.0.dist-info": {
+              "...": "truncated"
+            },
+            "requests": {
+              "...": "truncated"
+            },
+            "requests-2.33.0.dist-info": {
+              "...": "truncated"
+            },
+            "requests_toolbelt": {
+              "...": "truncated"
+            },
+            "requests_toolbelt-1.0.0.dist-info": {
+              "...": "truncated"
+            },
+            "sniffio": {
+              "...": "truncated"
+            },
+            "sniffio-1.3.1.dist-info": {
+              "...": "truncated"
+            },
+            "starlette": {
+              "...": "truncated"
+            },
+            "starlette-1.0.0.dist-info": {
+              "...": "truncated"
+            },
+            "stripe": {
+              "...": "truncated"
+            },
+            "stripe-15.0.0.dist-info": {
+              "...": "truncated"
+            },
+            "tenacity": {
+              "...": "truncated"
+            },
+            "tenacity-9.1.4.dist-info": {
+              "...": "truncated"
+            },
+            "tqdm": {
+              "...": "truncated"
+            },
+            "tqdm-4.67.3.dist-info": {
+              "...": "truncated"
+            },
+            "typing_extensions-4.15.0.dist-info": {
+              "...": "truncated"
+            },
+            "typing_inspection": {
+              "...": "truncated"
+            },
+            "typing_inspection-0.4.2.dist-info": {
+              "...": "truncated"
+            },
+            "urllib3": {
+              "...": "truncated"
+            },
+            "urllib3-2.6.3.dist-info": {
+              "...": "truncated"
+            },
+            "uuid_utils": {
+              "...": "truncated"
+            },
+            "uuid_utils-0.14.1.dist-info": {
+              "...": "truncated"
+            },
+            "xxhash": {
+              "...": "truncated"
+            },
+            "xxhash-3.6.0.dist-info": {
+              "...": "truncated"
+            },
+            "yaml": {
+              "...": "truncated"
+            },
+            "yamupata_integrations-0.1.0.dist-info": {
+              "...": "truncated"
+            },
+            "yarl": {
+              "...": "truncated"
+            },
+            "yarl-1.23.0.dist-info": {
+              "...": "truncated"
+            },
+            "zstandard": {
+              "...": "truncated"
+            },
+            "zstandard-0.25.0.dist-info": {
+              "...": "truncated"
+            }
+          }
+        }
+      }
+    },
+    "working_test.py": ".py",
+    "wsl": "",
+    "yamupata": {
+      "backend": {
+        "domain": {
+          "ais_providers": {}
+        },
+        "infrastructure": {
+          "providers": {}
+        },
+        "middleware": {},
+        "migrations": {},
+        "routers": {},
+        "templates": {
+          "contracts": {},
+          "esia": {},
+          "procurement": {}
+        },
+        "tests": {}
+      },
+      "frontend": {
+        "plugins": {
+          "health-check": {}
+        },
+        "public": {},
+        "src": {
+          "components": {
+            "Layout": {
+              "...": "truncated"
+            },
+            "ui": {
+              "...": "truncated"
+            }
+          },
+          "context": {},
+          "hooks": {},
+          "lib": {},
+          "pages": {}
+        }
+      },
+      "memory": {},
+      "test_reports": {
+        "pytest": {}
+      },
+      "tests": {}
+    },
+    "yamupata-intelligence": {
+      "app": {},
+      "components": {
+        "ui": {}
+      },
+      "lib": {},
+      "node_modules": {
+        "@alloc": {
+          "quick-lru": {}
+        },
+        "@babel": {
+          "code-frame": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "compat-data": {
+            "data": {
+              "...": "truncated"
+            }
+          },
+          "core": {
+            "lib": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "generator": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-annotate-as-pure": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-compilation-targets": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-create-class-features-plugin": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-globals": {
+            "data": {
+              "...": "truncated"
+            }
+          },
+          "helper-member-expression-to-functions": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-module-imports": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-module-transforms": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-optimise-call-expression": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-plugin-utils": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-replace-supers": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-skip-transparent-expression-wrappers": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-string-parser": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-validator-identifier": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helper-validator-option": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helpers": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "parser": {
+            "bin": {
+              "...": "truncated"
+            },
+            "lib": {
+              "...": "truncated"
+            },
+            "typings": {
+              "...": "truncated"
+            }
+          },
+          "plugin-syntax-jsx": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "plugin-syntax-typescript": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "plugin-transform-modules-commonjs": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "plugin-transform-typescript": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "preset-typescript": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "runtime": {
+            "helpers": {
+              "...": "truncated"
+            },
+            "regenerator": {
+              "...": "truncated"
+            }
+          },
+          "template": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "traverse": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "types": {
+            "lib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@clerk": {
+          "backend": {
+            "dist": {
+              "...": "truncated"
+            },
+            "errors": {
+              "...": "truncated"
+            },
+            "internal": {
+              "...": "truncated"
+            },
+            "jwt": {
+              "...": "truncated"
+            },
+            "proxy": {
+              "...": "truncated"
+            },
+            "webhooks": {
+              "...": "truncated"
+            }
+          },
+          "nextjs": {
+            "dist": {
+              "...": "truncated"
+            },
+            "errors": {
+              "...": "truncated"
+            },
+            "server": {
+              "...": "truncated"
+            },
+            "webhooks": {
+              "...": "truncated"
+            }
+          },
+          "react": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "shared": {
+            "dist": {
+              "...": "truncated"
+            },
+            "scripts": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@dotenvx": {
+          "dotenvx": {
+            "node_modules": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@ecies": {
+          "ciphers": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@emnapi": {
+          "core": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "runtime": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "wasi-threads": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@eslint": {
+          "config-array": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "config-helpers": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "core": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "eslintrc": {
+            "conf": {
+              "...": "truncated"
+            },
+            "dist": {
+              "...": "truncated"
+            },
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "js": {
+            "src": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "object-schema": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "plugin-kit": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@eslint-community": {
+          "eslint-utils": {
+            "node_modules": {
+              "...": "truncated"
+            }
+          },
+          "regexpp": {}
+        },
+        "@floating-ui": {
+          "core": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "dom": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-dom": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "utils": {
+            "dist": {
+              "...": "truncated"
+            },
+            "dom": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@hono": {
+          "node-server": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@humanfs": {
+          "core": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "node": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@humanwhocodes": {
+          "module-importer": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "retry": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@img": {
+          "colour": {},
+          "sharp-libvips-linux-x64": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "sharp-libvips-linuxmusl-x64": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "sharp-linux-x64": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "sharp-linuxmusl-x64": {
+            "lib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@inquirer": {
+          "ansi": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "confirm": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "core": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "figures": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "type": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@jridgewell": {
+          "gen-mapping": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "remapping": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "resolve-uri": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "sourcemap-codec": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "trace-mapping": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@modelcontextprotocol": {
+          "sdk": {
+            "dist": {
+              "...": "truncated"
+            },
+            "node_modules": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@mswjs": {
+          "interceptors": {
+            "ClientRequest": {
+              "...": "truncated"
+            },
+            "RemoteHttpInterceptor": {
+              "...": "truncated"
+            },
+            "WebSocket": {
+              "...": "truncated"
+            },
+            "XMLHttpRequest": {
+              "...": "truncated"
+            },
+            "fetch": {
+              "...": "truncated"
+            },
+            "lib": {
+              "...": "truncated"
+            },
+            "presets": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@napi-rs": {
+          "wasm-runtime": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@next": {
+          "env": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "eslint-plugin-next": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "swc-linux-x64-gnu": {},
+          "swc-linux-x64-musl": {}
+        },
+        "@noble": {
+          "ciphers": {
+            "esm": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "curves": {
+            "abstract": {
+              "...": "truncated"
+            },
+            "esm": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "hashes": {
+            "esm": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@nodelib": {
+          "fs.scandir": {
+            "out": {
+              "...": "truncated"
+            }
+          },
+          "fs.stat": {
+            "out": {
+              "...": "truncated"
+            }
+          },
+          "fs.walk": {
+            "out": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@nolyfill": {
+          "is-core-module": {}
+        },
+        "@open-draft": {
+          "deferred-promise": {
+            "build": {
+              "...": "truncated"
+            }
+          },
+          "logger": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "until": {
+            "lib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@radix-ui": {
+          "number": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "primitive": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-accessible-icon": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-accordion": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-alert-dialog": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "react-arrow": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-aspect-ratio": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-avatar": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-checkbox": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-collapsible": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-collection": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-compose-refs": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-context": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-context-menu": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-dialog": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-direction": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-dismissable-layer": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-dropdown-menu": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-focus-guards": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-focus-scope": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-form": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-hover-card": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-id": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-label": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-menu": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-menubar": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-navigation-menu": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-one-time-password-field": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "react-password-toggle-field": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "react-popover": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-popper": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-portal": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-presence": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-primitive": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-progress": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-radio-group": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-roving-focus": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-scroll-area": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-select": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-separator": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-slider": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-slot": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-switch": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-tabs": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-toast": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-toggle": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-toggle-group": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-toolbar": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-tooltip": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-use-callback-ref": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-use-controllable-state": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-use-effect-event": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "react-use-escape-keydown": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-use-is-hydrated": {
+            "dist": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "react-use-layout-effect": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-use-previous": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-use-rect": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-use-size": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "react-visually-hidden": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "rect": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@react-pdf": {
+          "fns": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "font": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "image": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "layout": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "pdfkit": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "png-js": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "primitives": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "reconciler": {
+            "lib": {
+              "...": "truncated"
+            },
+            "node_modules": {
+              "...": "truncated"
+            }
+          },
+          "render": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "renderer": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "stylesheet": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "textkit": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "types": {}
+        },
+        "@reduxjs": {
+          "toolkit": {
+            "dist": {
+              "...": "truncated"
+            },
+            "node_modules": {
+              "...": "truncated"
+            },
+            "query": {
+              "...": "truncated"
+            },
+            "react": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@rtsao": {
+          "scc": {}
+        },
+        "@sec-ant": {
+          "readable-stream": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@sindresorhus": {
+          "merge-streams": {}
+        },
+        "@stablelib": {
+          "base64": {
+            "lib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@standard-schema": {
+          "spec": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "utils": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@swc": {
+          "helpers": {
+            "_": {
+              "...": "truncated"
+            },
+            "cjs": {
+              "...": "truncated"
+            },
+            "esm": {
+              "...": "truncated"
+            },
+            "scripts": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@tailwindcss": {
+          "node": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "oxide": {},
+          "oxide-linux-x64-gnu": {},
+          "oxide-linux-x64-musl": {},
+          "postcss": {
+            "dist": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@tanstack": {
+          "query-core": {
+            "build": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@ts-morph": {
+          "common": {
+            "dist": {
+              "...": "truncated"
+            },
+            "lib": {
+              "...": "truncated"
+            },
+            "node_modules": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@tybys": {
+          "wasm-util": {
+            "dist": {
+              "...": "truncated"
+            },
+            "lib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@types": {
+          "d3-array": {},
+          "d3-color": {},
+          "d3-ease": {},
+          "d3-interpolate": {},
+          "d3-path": {},
+          "d3-scale": {},
+          "d3-shape": {},
+          "d3-time": {},
+          "d3-timer": {},
+          "estree": {},
+          "json-schema": {},
+          "json5": {},
+          "node": {
+            "assert": {
+              "...": "truncated"
+            },
+            "compatibility": {
+              "...": "truncated"
+            },
+            "dns": {
+              "...": "truncated"
+            },
+            "fs": {
+              "...": "truncated"
+            },
+            "readline": {
+              "...": "truncated"
+            },
+            "stream": {
+              "...": "truncated"
+            },
+            "timers": {
+              "...": "truncated"
+            },
+            "ts5.6": {
+              "...": "truncated"
+            },
+            "web-globals": {
+              "...": "truncated"
+            }
+          },
+          "react": {
+            "ts5.0": {
+              "...": "truncated"
+            }
+          },
+          "react-dom": {
+            "test-utils": {
+              "...": "truncated"
+            }
+          },
+          "statuses": {},
+          "use-sync-external-store": {
+            "shim": {
+              "...": "truncated"
+            }
+          },
+          "validate-npm-package-name": {}
+        },
+        "@typescript-eslint": {
+          "eslint-plugin": {
+            "dist": {
+              "...": "truncated"
+            },
+            "node_modules": {
+              "...": "truncated"
+            }
+          },
+          "parser": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "project-service": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "scope-manager": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "tsconfig-utils": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "type-utils": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "types": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "typescript-estree": {
+            "dist": {
+              "...": "truncated"
+            },
+            "node_modules": {
+              "...": "truncated"
+            }
+          },
+          "utils": {
+            "dist": {
+              "...": "truncated"
+            }
+          },
+          "visitor-keys": {
+            "dist": {
+              "...": "truncated"
+            },
+            "node_modules": {
+              "...": "truncated"
+            }
+          }
+        },
+        "@unrs": {
+          "resolver-binding-linux-x64-gnu": {},
+          "resolver-binding-linux-x64-musl": {}
+        },
+        "abs-svg-path": {},
+        "accepts": {},
+        "acorn": {
+          "bin": {},
+          "dist": {}
+        },
+        "acorn-jsx": {},
+        "agent-base": {
+          "dist": {}
+        },
+        "ajv": {
+          "dist": {},
+          "lib": {
+            "compile": {
+              "...": "truncated"
+            },
+            "dot": {
+              "...": "truncated"
+            },
+            "dotjs": {
+              "...": "truncated"
+            },
+            "refs": {
+              "...": "truncated"
+            }
+          },
+          "scripts": {}
+        },
+        "ajv-formats": {
+          "dist": {},
+          "node_modules": {
+            "ajv": {
+              "...": "truncated"
+            },
+            "json-schema-traverse": {
+              "...": "truncated"
+            }
+          },
+          "src": {}
+        },
+        "ansi-regex": {},
+        "ansi-styles": {},
+        "argparse": {
+          "lib": {}
+        },
+        "aria-hidden": {
+          "dist": {
+            "es2015": {
+              "...": "truncated"
+            },
+            "es2019": {
+              "...": "truncated"
+            },
+            "es5": {
+              "...": "truncated"
+            }
+          }
+        },
+        "aria-query": {
+          "lib": {
+            "etc": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "array-buffer-byte-length": {
+          "test": {}
+        },
+        "array-includes": {
+          "test": {}
+        },
+        "array.prototype.findlast": {
+          "test": {}
+        },
+        "array.prototype.findlastindex": {
+          "test": {}
+        },
+        "array.prototype.flat": {
+          "test": {}
+        },
+        "array.prototype.flatmap": {
+          "test": {}
+        },
+        "array.prototype.tosorted": {
+          "test": {}
+        },
+        "arraybuffer.prototype.slice": {
+          "test": {}
+        },
+        "ast-types": {
+          "lib": {
+            "def": {
+              "...": "truncated"
+            },
+            "gen": {
+              "...": "truncated"
+            }
+          }
+        },
+        "ast-types-flow": {
+          "lib": {}
+        },
+        "async-function": {
+          "test": {}
+        },
+        "available-typed-arrays": {
+          "test": {}
+        },
+        "axe-core": {
+          "locales": {}
+        },
+        "axobject-query": {
+          "lib": {
+            "etc": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "balanced-match": {},
+        "base64-js": {},
+        "baseline-browser-mapping": {
+          "dist": {}
+        },
+        "bidi-js": {
+          "dist": {},
+          "src": {
+            "data": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "body-parser": {
+          "lib": {
+            "types": {
+              "...": "truncated"
+            }
+          }
+        },
+        "brace-expansion": {},
+        "braces": {
+          "lib": {}
+        },
+        "brotli": {
+          "build": {},
+          "dec": {},
+          "enc": {}
+        },
+        "browserify-zlib": {
+          "lib": {},
+          "src": {}
+        },
+        "browserslist": {},
+        "bundle-name": {},
+        "bytes": {},
+        "call-bind": {
+          "test": {}
+        },
+        "call-bind-apply-helpers": {
+          "test": {}
+        },
+        "call-bound": {
+          "test": {}
+        },
+        "callsites": {},
+        "caniuse-lite": {
+          "data": {
+            "features": {
+              "...": "truncated"
+            },
+            "regions": {
+              "...": "truncated"
+            }
+          },
+          "dist": {
+            "lib": {
+              "...": "truncated"
+            },
+            "unpacker": {
+              "...": "truncated"
+            }
+          }
+        },
+        "chalk": {
+          "source": {}
+        },
+        "class-variance-authority": {
+          "dist": {}
+        },
+        "cli-cursor": {},
+        "cli-spinners": {},
+        "cli-width": {},
+        "client-only": {},
+        "cliui": {
+          "build": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "node_modules": {
+            "ansi-regex": {
+              "...": "truncated"
+            },
+            "emoji-regex": {
+              "...": "truncated"
+            },
+            "string-width": {
+              "...": "truncated"
+            },
+            "strip-ansi": {
+              "...": "truncated"
+            },
+            "wrap-ansi": {
+              "...": "truncated"
+            }
+          }
+        },
+        "clone": {},
+        "clsx": {
+          "dist": {}
+        },
+        "code-block-writer": {
+          "esm": {
+            "deps": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          },
+          "script": {
+            "deps": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          }
+        },
+        "color-convert": {},
+        "color-name": {},
+        "color-string": {},
+        "commander": {
+          "lib": {},
+          "typings": {}
+        },
+        "concat-map": {
+          "example": {},
+          "test": {}
+        },
+        "content-disposition": {},
+        "content-type": {},
+        "convert-source-map": {},
+        "cookie": {},
+        "cookie-signature": {},
+        "cors": {
+          "lib": {}
+        },
+        "cosmiconfig": {
+          "dist": {}
+        },
+        "cross-spawn": {
+          "lib": {
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "crypto-js": {
+          "docs": {}
+        },
+        "cssesc": {
+          "bin": {},
+          "man": {}
+        },
+        "csstype": {},
+        "d3-array": {
+          "dist": {},
+          "src": {
+            "threshold": {
+              "...": "truncated"
+            }
+          }
+        },
+        "d3-color": {
+          "dist": {},
+          "src": {}
+        },
+        "d3-ease": {
+          "dist": {},
+          "src": {}
+        },
+        "d3-format": {
+          "dist": {},
+          "locale": {},
+          "src": {}
+        },
+        "d3-interpolate": {
+          "dist": {},
+          "src": {
+            "transform": {
+              "...": "truncated"
+            }
+          }
+        },
+        "d3-path": {
+          "dist": {},
+          "src": {}
+        },
+        "d3-scale": {
+          "dist": {},
+          "src": {}
+        },
+        "d3-shape": {
+          "dist": {},
+          "src": {
+            "curve": {
+              "...": "truncated"
+            },
+            "offset": {
+              "...": "truncated"
+            },
+            "order": {
+              "...": "truncated"
+            },
+            "symbol": {
+              "...": "truncated"
+            }
+          }
+        },
+        "d3-time": {
+          "dist": {},
+          "src": {}
+        },
+        "d3-time-format": {
+          "dist": {},
+          "locale": {},
+          "src": {}
+        },
+        "d3-timer": {
+          "dist": {},
+          "src": {}
+        },
+        "damerau-levenshtein": {
+          "scripts": {},
+          "test": {}
+        },
+        "data-uri-to-buffer": {
+          "dist": {},
+          "src": {}
+        },
+        "data-view-buffer": {
+          "test": {}
+        },
+        "data-view-byte-length": {
+          "test": {}
+        },
+        "data-view-byte-offset": {
+          "test": {}
+        },
+        "debug": {
+          "src": {}
+        },
+        "decimal.js-light": {
+          "doc": {}
+        },
+        "dedent": {
+          "dist": {}
+        },
+        "deep-is": {
+          "example": {},
+          "test": {}
+        },
+        "deepmerge": {
+          "dist": {}
+        },
+        "default-browser": {},
+        "default-browser-id": {},
+        "define-data-property": {
+          "test": {}
+        },
+        "define-lazy-prop": {},
+        "define-properties": {},
+        "depd": {
+          "lib": {
+            "browser": {
+              "...": "truncated"
+            }
+          }
+        },
+        "dequal": {
+          "dist": {},
+          "lite": {}
+        },
+        "detect-libc": {
+          "lib": {}
+        },
+        "detect-node-es": {
+          "es5": {},
+          "esm": {}
+        },
+        "dfa": {},
+        "diff": {
+          "dist": {},
+          "libcjs": {
+            "convert": {
+              "...": "truncated"
+            },
+            "diff": {
+              "...": "truncated"
+            },
+            "patch": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          },
+          "libesm": {
+            "convert": {
+              "...": "truncated"
+            },
+            "diff": {
+              "...": "truncated"
+            },
+            "patch": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "doctrine": {
+          "lib": {}
+        },
+        "dotenv": {
+          "lib": {}
+        },
+        "dunder-proto": {
+          "test": {}
+        },
+        "eciesjs": {
+          "dist": {
+            "keys": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          }
+        },
+        "ee-first": {},
+        "electron-to-chromium": {},
+        "emoji-regex": {
+          "es2015": {}
+        },
+        "emoji-regex-xs": {},
+        "encodeurl": {},
+        "enhanced-resolve": {
+          "lib": {
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "env-paths": {},
+        "error-ex": {},
+        "es-abstract": {
+          "2015": {
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2016": {
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2017": {
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2018": {
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2019": {
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2020": {
+            "BigInt": {
+              "...": "truncated"
+            },
+            "Number": {
+              "...": "truncated"
+            },
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2021": {
+            "BigInt": {
+              "...": "truncated"
+            },
+            "Number": {
+              "...": "truncated"
+            },
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2022": {
+            "BigInt": {
+              "...": "truncated"
+            },
+            "Number": {
+              "...": "truncated"
+            },
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2023": {
+            "BigInt": {
+              "...": "truncated"
+            },
+            "Number": {
+              "...": "truncated"
+            },
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2024": {
+            "BigInt": {
+              "...": "truncated"
+            },
+            "Number": {
+              "...": "truncated"
+            },
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "2025": {
+            "BigInt": {
+              "...": "truncated"
+            },
+            "Number": {
+              "...": "truncated"
+            },
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "5": {},
+          "helpers": {
+            "records": {
+              "...": "truncated"
+            }
+          },
+          "operations": {}
+        },
+        "es-define-property": {
+          "test": {}
+        },
+        "es-errors": {
+          "test": {}
+        },
+        "es-iterator-helpers": {
+          "Iterator": {},
+          "Iterator.concat": {},
+          "Iterator.from": {},
+          "Iterator.prototype": {},
+          "Iterator.prototype.constructor": {},
+          "Iterator.prototype.drop": {},
+          "Iterator.prototype.every": {},
+          "Iterator.prototype.filter": {},
+          "Iterator.prototype.find": {},
+          "Iterator.prototype.flatMap": {},
+          "Iterator.prototype.forEach": {},
+          "Iterator.prototype.includes": {},
+          "Iterator.prototype.map": {},
+          "Iterator.prototype.reduce": {},
+          "Iterator.prototype.some": {},
+          "Iterator.prototype.take": {},
+          "Iterator.prototype.toArray": {},
+          "Iterator.zip": {},
+          "Iterator.zipKeyed": {},
+          "IteratorHelperPrototype": {},
+          "WrapForValidIteratorPrototype": {},
+          "aos": {},
+          "test": {
+            "helpers": {
+              "...": "truncated"
+            }
+          }
+        },
+        "es-object-atoms": {
+          "test": {}
+        },
+        "es-set-tostringtag": {
+          "test": {}
+        },
+        "es-shim-unscopables": {
+          "test": {}
+        },
+        "es-to-primitive": {
+          "helpers": {},
+          "test": {}
+        },
+        "es-toolkit": {
+          "compat": {},
+          "dist": {
+            "_internal": {
+              "...": "truncated"
+            },
+            "array": {
+              "...": "truncated"
+            },
+            "compat": {
+              "...": "truncated"
+            },
+            "error": {
+              "...": "truncated"
+            },
+            "function": {
+              "...": "truncated"
+            },
+            "map": {
+              "...": "truncated"
+            },
+            "math": {
+              "...": "truncated"
+            },
+            "object": {
+              "...": "truncated"
+            },
+            "predicate": {
+              "...": "truncated"
+            },
+            "promise": {
+              "...": "truncated"
+            },
+            "set": {
+              "...": "truncated"
+            },
+            "string": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "compat": {
+              "...": "truncated"
+            }
+          }
+        },
+        "escalade": {
+          "dist": {},
+          "sync": {}
+        },
+        "escape-html": {},
+        "escape-string-regexp": {},
+        "eslint": {
+          "bin": {},
+          "conf": {},
+          "lib": {
+            "cli-engine": {
+              "...": "truncated"
+            },
+            "config": {
+              "...": "truncated"
+            },
+            "eslint": {
+              "...": "truncated"
+            },
+            "languages": {
+              "...": "truncated"
+            },
+            "linter": {
+              "...": "truncated"
+            },
+            "rule-tester": {
+              "...": "truncated"
+            },
+            "rules": {
+              "...": "truncated"
+            },
+            "services": {
+              "...": "truncated"
+            },
+            "shared": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "messages": {}
+        },
+        "eslint-config-next": {
+          "dist": {},
+          "node_modules": {
+            "globals": {
+              "...": "truncated"
+            }
+          }
+        },
+        "eslint-import-resolver-node": {
+          "node_modules": {
+            "debug": {
+              "...": "truncated"
+            }
+          }
+        },
+        "eslint-import-resolver-typescript": {
+          "lib": {}
+        },
+        "eslint-module-utils": {
+          "node_modules": {
+            "debug": {
+              "...": "truncated"
+            }
+          }
+        },
+        "eslint-plugin-import": {
+          "config": {
+            "flat": {
+              "...": "truncated"
+            }
+          },
+          "docs": {
+            "rules": {
+              "...": "truncated"
+            }
+          },
+          "lib": {
+            "core": {
+              "...": "truncated"
+            },
+            "exportMap": {
+              "...": "truncated"
+            },
+            "rules": {
+              "...": "truncated"
+            }
+          },
+          "memo-parser": {},
+          "node_modules": {
+            "debug": {
+              "...": "truncated"
+            }
+          }
+        },
+        "eslint-plugin-jsx-a11y": {
+          "__mocks__": {},
+          "__tests__": {
+            "__util__": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "docs": {
+            "rules": {
+              "...": "truncated"
+            }
+          },
+          "lib": {
+            "configs": {
+              "...": "truncated"
+            },
+            "rules": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "eslint-plugin-react": {
+          "configs": {},
+          "lib": {
+            "rules": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          },
+          "node_modules": {
+            "resolve": {
+              "...": "truncated"
+            }
+          }
+        },
+        "eslint-plugin-react-hooks": {
+          "cjs": {}
+        },
+        "eslint-scope": {
+          "dist": {},
+          "lib": {}
+        },
+        "eslint-visitor-keys": {
+          "dist": {},
+          "lib": {}
+        },
+        "espree": {
+          "dist": {},
+          "lib": {}
+        },
+        "esprima": {
+          "bin": {},
+          "dist": {}
+        },
+        "esquery": {
+          "dist": {}
+        },
+        "esrecurse": {},
+        "estraverse": {},
+        "esutils": {
+          "lib": {}
+        },
+        "etag": {},
+        "eventemitter3": {
+          "dist": {}
+        },
+        "events": {
+          "tests": {}
+        },
+        "eventsource": {
+          "dist": {},
+          "src": {}
+        },
+        "eventsource-parser": {
+          "dist": {},
+          "src": {}
+        },
+        "execa": {
+          "lib": {
+            "arguments": {
+              "...": "truncated"
+            },
+            "convert": {
+              "...": "truncated"
+            },
+            "io": {
+              "...": "truncated"
+            },
+            "ipc": {
+              "...": "truncated"
+            },
+            "methods": {
+              "...": "truncated"
+            },
+            "pipe": {
+              "...": "truncated"
+            },
+            "resolve": {
+              "...": "truncated"
+            },
+            "return": {
+              "...": "truncated"
+            },
+            "stdio": {
+              "...": "truncated"
+            },
+            "terminate": {
+              "...": "truncated"
+            },
+            "transform": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            },
+            "verbose": {
+              "...": "truncated"
+            }
+          },
+          "types": {
+            "arguments": {
+              "...": "truncated"
+            },
+            "methods": {
+              "...": "truncated"
+            },
+            "return": {
+              "...": "truncated"
+            },
+            "stdio": {
+              "...": "truncated"
+            },
+            "subprocess": {
+              "...": "truncated"
+            },
+            "transform": {
+              "...": "truncated"
+            }
+          }
+        },
+        "express": {
+          "lib": {}
+        },
+        "express-rate-limit": {
+          "dist": {}
+        },
+        "fast-deep-equal": {
+          "es6": {}
+        },
+        "fast-glob": {
+          "node_modules": {
+            "glob-parent": {
+              "...": "truncated"
+            }
+          },
+          "out": {
+            "managers": {
+              "...": "truncated"
+            },
+            "providers": {
+              "...": "truncated"
+            },
+            "readers": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          }
+        },
+        "fast-json-stable-stringify": {
+          "benchmark": {},
+          "example": {},
+          "test": {}
+        },
+        "fast-levenshtein": {},
+        "fast-sha256": {},
+        "fast-uri": {
+          "benchmark": {},
+          "lib": {},
+          "test": {
+            "fixtures": {
+              "...": "truncated"
+            }
+          },
+          "types": {}
+        },
+        "fastq": {
+          "test": {}
+        },
+        "fetch-blob": {},
+        "figures": {},
+        "file-entry-cache": {},
+        "fill-range": {},
+        "finalhandler": {},
+        "find-up": {},
+        "flat-cache": {
+          "src": {}
+        },
+        "flatted": {
+          "cjs": {},
+          "esm": {},
+          "golang": {
+            "pkg": {
+              "...": "truncated"
+            }
+          },
+          "php": {},
+          "python": {},
+          "types": {}
+        },
+        "fontkit": {
+          "dist": {},
+          "src": {
+            "aat": {
+              "...": "truncated"
+            },
+            "cff": {
+              "...": "truncated"
+            },
+            "glyph": {
+              "...": "truncated"
+            },
+            "layout": {
+              "...": "truncated"
+            },
+            "opentype": {
+              "...": "truncated"
+            },
+            "subset": {
+              "...": "truncated"
+            },
+            "tables": {
+              "...": "truncated"
+            }
+          }
+        },
+        "for-each": {
+          "test": {}
+        },
+        "formdata-polyfill": {},
+        "forwarded": {},
+        "framer-motion": {
+          "client": {},
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            },
+            "es": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "dom": {
+            "mini": {
+              "...": "truncated"
+            }
+          },
+          "m": {},
+          "mini": {}
+        },
+        "fresh": {},
+        "fs-extra": {
+          "lib": {
+            "copy": {
+              "...": "truncated"
+            },
+            "empty": {
+              "...": "truncated"
+            },
+            "ensure": {
+              "...": "truncated"
+            },
+            "fs": {
+              "...": "truncated"
+            },
+            "json": {
+              "...": "truncated"
+            },
+            "mkdirs": {
+              "...": "truncated"
+            },
+            "move": {
+              "...": "truncated"
+            },
+            "output-file": {
+              "...": "truncated"
+            },
+            "path-exists": {
+              "...": "truncated"
+            },
+            "remove": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "function-bind": {
+          "test": {}
+        },
+        "function.prototype.name": {
+          "helpers": {},
+          "test": {}
+        },
+        "functions-have-names": {
+          "test": {}
+        },
+        "fuzzysort": {},
+        "generator-function": {
+          "test": {}
+        },
+        "gensync": {
+          "test": {}
+        },
+        "get-caller-file": {},
+        "get-east-asian-width": {},
+        "get-intrinsic": {
+          "test": {}
+        },
+        "get-nonce": {
+          "dist": {
+            "es2015": {
+              "...": "truncated"
+            },
+            "es5": {
+              "...": "truncated"
+            }
+          }
+        },
+        "get-own-enumerable-keys": {},
+        "get-proto": {
+          "test": {}
+        },
+        "get-stream": {
+          "source": {}
+        },
+        "get-symbol-description": {
+          "test": {}
+        },
+        "get-tsconfig": {
+          "dist": {}
+        },
+        "glob-parent": {},
+        "glob-to-regexp": {},
+        "globals": {},
+        "globalthis": {
+          "test": {}
+        },
+        "gopd": {
+          "test": {}
+        },
+        "graceful-fs": {},
+        "graphql": {
+          "error": {},
+          "execution": {},
+          "jsutils": {},
+          "language": {},
+          "subscription": {},
+          "type": {},
+          "utilities": {},
+          "validation": {
+            "rules": {
+              "...": "truncated"
+            }
+          }
+        },
+        "has-bigints": {
+          "test": {}
+        },
+        "has-flag": {},
+        "has-property-descriptors": {
+          "test": {}
+        },
+        "has-proto": {
+          "test": {}
+        },
+        "has-symbols": {
+          "test": {
+            "shams": {
+              "...": "truncated"
+            }
+          }
+        },
+        "has-tostringtag": {
+          "test": {
+            "shams": {
+              "...": "truncated"
+            }
+          }
+        },
+        "hasown": {},
+        "headers-polyfill": {
+          "lib": {}
+        },
+        "hermes-estree": {
+          "dist": {
+            "generated": {
+              "...": "truncated"
+            }
+          }
+        },
+        "hermes-parser": {
+          "dist": {
+            "babel": {
+              "...": "truncated"
+            },
+            "estree": {
+              "...": "truncated"
+            },
+            "generated": {
+              "...": "truncated"
+            },
+            "transform": {
+              "...": "truncated"
+            },
+            "traverse": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          }
+        },
+        "hono": {
+          "dist": {
+            "adapter": {
+              "...": "truncated"
+            },
+            "cjs": {
+              "...": "truncated"
+            },
+            "client": {
+              "...": "truncated"
+            },
+            "helper": {
+              "...": "truncated"
+            },
+            "jsx": {
+              "...": "truncated"
+            },
+            "middleware": {
+              "...": "truncated"
+            },
+            "preset": {
+              "...": "truncated"
+            },
+            "request": {
+              "...": "truncated"
+            },
+            "router": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            },
+            "validator": {
+              "...": "truncated"
+            }
+          }
+        },
+        "hsl-to-hex": {
+          "test": {}
+        },
+        "hsl-to-rgb-for-reals": {
+          "test": {}
+        },
+        "http-errors": {},
+        "https-proxy-agent": {
+          "dist": {}
+        },
+        "human-signals": {
+          "build": {
+            "src": {
+              "...": "truncated"
+            }
+          }
+        },
+        "hyphen": {
+          "af": {},
+          "as": {},
+          "be": {},
+          "bg": {},
+          "bn": {},
+          "ca": {},
+          "cop": {},
+          "cs": {},
+          "cu": {},
+          "cy": {},
+          "da": {},
+          "de": {},
+          "de-1901": {},
+          "de-1996": {},
+          "de-ch-1901": {},
+          "el": {},
+          "el-monoton": {},
+          "el-polyton": {},
+          "en": {},
+          "en-gb": {},
+          "en-us": {},
+          "es": {},
+          "et": {},
+          "ethi": {},
+          "eu": {},
+          "fi": {},
+          "fi-x-school": {},
+          "fr": {},
+          "fur": {},
+          "ga": {},
+          "gl": {},
+          "grc": {},
+          "gu": {},
+          "hi": {},
+          "hr": {},
+          "hsb": {},
+          "hu": {},
+          "hy": {},
+          "ia": {},
+          "id": {},
+          "is": {},
+          "it": {},
+          "ka": {},
+          "kmr": {},
+          "kn": {},
+          "la": {},
+          "la-x-classic": {},
+          "la-x-liturgic": {},
+          "lt": {},
+          "lv": {},
+          "mk": {},
+          "ml": {},
+          "mn": {},
+          "mn-cyrl": {},
+          "mn-cyrl-x-lmc": {},
+          "mr": {},
+          "mul-ethi": {},
+          "nb": {},
+          "nl": {},
+          "nn": {},
+          "no": {},
+          "oc": {},
+          "or": {},
+          "pa": {},
+          "patterns": {},
+          "pi": {},
+          "pl": {},
+          "pms": {},
+          "pt": {},
+          "rm": {},
+          "ro": {},
+          "ru": {},
+          "sa": {},
+          "sh": {},
+          "sh-cyrl": {},
+          "sh-latn": {},
+          "sk": {},
+          "sl": {},
+          "sq": {},
+          "sr": {},
+          "sr-cyrl": {},
+          "sv": {},
+          "ta": {},
+          "te": {},
+          "th": {},
+          "tk": {},
+          "tr": {},
+          "uk": {},
+          "zh": {},
+          "zh-latn-pinyin": {}
+        },
+        "iconv-lite": {
+          "encodings": {
+            "tables": {
+              "...": "truncated"
+            }
+          },
+          "lib": {
+            "helpers": {
+              "...": "truncated"
+            }
+          },
+          "types": {}
+        },
+        "ignore": {},
+        "immer": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "core": {
+              "...": "truncated"
+            },
+            "plugins": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          }
+        },
+        "import-fresh": {},
+        "imurmurhash": {},
+        "inherits": {},
+        "internal-slot": {
+          "test": {}
+        },
+        "internmap": {
+          "dist": {},
+          "src": {}
+        },
+        "ip-address": {
+          "dist": {
+            "v4": {
+              "...": "truncated"
+            },
+            "v6": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "v4": {
+              "...": "truncated"
+            },
+            "v6": {
+              "...": "truncated"
+            }
+          }
+        },
+        "ipaddr.js": {
+          "lib": {}
+        },
+        "is-array-buffer": {
+          "test": {}
+        },
+        "is-arrayish": {},
+        "is-async-function": {
+          "test": {}
+        },
+        "is-bigint": {
+          "test": {}
+        },
+        "is-boolean-object": {
+          "test": {}
+        },
+        "is-bun-module": {
+          "dist": {},
+          "node_modules": {
+            "semver": {
+              "...": "truncated"
+            }
+          }
+        },
+        "is-callable": {
+          "test": {}
+        },
+        "is-core-module": {
+          "test": {}
+        },
+        "is-data-view": {
+          "test": {}
+        },
+        "is-date-object": {
+          "test": {}
+        },
+        "is-docker": {},
+        "is-extglob": {},
+        "is-finalizationregistry": {
+          "test": {}
+        },
+        "is-fullwidth-code-point": {},
+        "is-generator-function": {
+          "test": {}
+        },
+        "is-glob": {},
+        "is-in-ssh": {},
+        "is-inside-container": {},
+        "is-interactive": {},
+        "is-map": {
+          "test": {}
+        },
+        "is-negative-zero": {
+          "test": {}
+        },
+        "is-node-process": {
+          "lib": {}
+        },
+        "is-number": {},
+        "is-number-object": {
+          "test": {}
+        },
+        "is-obj": {},
+        "is-plain-obj": {},
+        "is-promise": {},
+        "is-regex": {
+          "test": {}
+        },
+        "is-regexp": {},
+        "is-set": {
+          "test": {}
+        },
+        "is-shared-array-buffer": {
+          "test": {}
+        },
+        "is-stream": {},
+        "is-string": {
+          "test": {}
+        },
+        "is-symbol": {
+          "test": {}
+        },
+        "is-typed-array": {
+          "test": {}
+        },
+        "is-unicode-supported": {},
+        "is-url": {
+          "test": {}
+        },
+        "is-weakmap": {
+          "test": {}
+        },
+        "is-weakref": {
+          "test": {}
+        },
+        "is-weakset": {
+          "test": {}
+        },
+        "is-wsl": {},
+        "isarray": {},
+        "isexe": {
+          "test": {}
+        },
+        "iterator.prototype": {
+          "test": {}
+        },
+        "jay-peg": {
+          "dist": {},
+          "src": {
+            "markers": {
+              "...": "truncated"
+            }
+          }
+        },
+        "jiti": {
+          "dist": {},
+          "lib": {}
+        },
+        "jose": {
+          "dist": {
+            "types": {
+              "...": "truncated"
+            },
+            "webapi": {
+              "...": "truncated"
+            }
+          }
+        },
+        "js-cookie": {
+          "dist": {}
+        },
+        "js-tokens": {},
+        "js-yaml": {
+          "bin": {},
+          "dist": {},
+          "lib": {
+            "schema": {
+              "...": "truncated"
+            },
+            "type": {
+              "...": "truncated"
+            }
+          }
+        },
+        "jsesc": {
+          "bin": {},
+          "man": {}
+        },
+        "json-buffer": {
+          "test": {}
+        },
+        "json-parse-even-better-errors": {},
+        "json-schema-traverse": {
+          "spec": {
+            "fixtures": {
+              "...": "truncated"
+            }
+          }
+        },
+        "json-schema-typed": {},
+        "json-stable-stringify-without-jsonify": {
+          "example": {},
+          "test": {}
+        },
+        "json5": {
+          "dist": {},
+          "lib": {}
+        },
+        "jsonfile": {},
+        "jsx-ast-utils": {
+          "__tests__": {
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "lib": {
+            "values": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "values": {
+              "...": "truncated"
+            }
+          }
+        },
+        "keyv": {
+          "src": {}
+        },
+        "kleur": {},
+        "language-subtag-registry": {
+          "data": {
+            "json": {
+              "...": "truncated"
+            }
+          }
+        },
+        "language-tags": {
+          "lib": {}
+        },
+        "levn": {
+          "lib": {}
+        },
+        "lightningcss": {
+          "node": {}
+        },
+        "lightningcss-linux-x64-gnu": {},
+        "lightningcss-linux-x64-musl": {},
+        "linebreak": {
+          "dist": {},
+          "node_modules": {
+            "base64-js": {
+              "...": "truncated"
+            }
+          }
+        },
+        "lines-and-columns": {
+          "build": {}
+        },
+        "locate-path": {},
+        "lodash.merge": {},
+        "log-symbols": {
+          "node_modules": {
+            "chalk": {
+              "...": "truncated"
+            },
+            "is-unicode-supported": {
+              "...": "truncated"
+            }
+          }
+        },
+        "loose-envify": {},
+        "lru-cache": {},
+        "lucide-react": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            },
+            "esm": {
+              "...": "truncated"
+            },
+            "umd": {
+              "...": "truncated"
+            }
+          }
+        },
+        "magic-string": {
+          "dist": {}
+        },
+        "math-intrinsics": {
+          "constants": {},
+          "test": {}
+        },
+        "media-engine": {
+          "src": {},
+          "test": {}
+        },
+        "media-typer": {},
+        "merge-descriptors": {},
+        "merge-stream": {},
+        "merge2": {},
+        "micromatch": {},
+        "mime-db": {},
+        "mime-types": {},
+        "mimic-fn": {},
+        "mimic-function": {},
+        "minimatch": {},
+        "minimist": {
+          "example": {},
+          "test": {}
+        },
+        "motion-dom": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            },
+            "es": {
+              "...": "truncated"
+            }
+          }
+        },
+        "motion-utils": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            },
+            "es": {
+              "...": "truncated"
+            }
+          }
+        },
+        "ms": {},
+        "msw": {
+          "browser": {},
+          "cli": {},
+          "config": {
+            "scripts": {
+              "...": "truncated"
+            }
+          },
+          "lib": {
+            "browser": {
+              "...": "truncated"
+            },
+            "core": {
+              "...": "truncated"
+            },
+            "iife": {
+              "...": "truncated"
+            },
+            "native": {
+              "...": "truncated"
+            },
+            "node": {
+              "...": "truncated"
+            },
+            "shims": {
+              "...": "truncated"
+            }
+          },
+          "native": {},
+          "node": {},
+          "node_modules": {
+            "cookie": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "browser": {
+              "...": "truncated"
+            },
+            "core": {
+              "...": "truncated"
+            },
+            "iife": {
+              "...": "truncated"
+            },
+            "native": {
+              "...": "truncated"
+            },
+            "node": {
+              "...": "truncated"
+            },
+            "shims": {
+              "...": "truncated"
+            }
+          }
+        },
+        "mute-stream": {
+          "lib": {}
+        },
+        "nanoid": {
+          "async": {},
+          "bin": {},
+          "non-secure": {},
+          "url-alphabet": {}
+        },
+        "napi-postinstall": {
+          "lib": {}
+        },
+        "natural-compare": {},
+        "negotiator": {
+          "lib": {}
+        },
+        "next": {
+          "compat": {},
+          "dist": {
+            "api": {
+              "...": "truncated"
+            },
+            "bin": {
+              "...": "truncated"
+            },
+            "build": {
+              "...": "truncated"
+            },
+            "bundle-analyzer": {
+              "...": "truncated"
+            },
+            "cli": {
+              "...": "truncated"
+            },
+            "client": {
+              "...": "truncated"
+            },
+            "compiled": {
+              "...": "truncated"
+            },
+            "diagnostics": {
+              "...": "truncated"
+            },
+            "docs": {
+              "...": "truncated"
+            },
+            "esm": {
+              "...": "truncated"
+            },
+            "experimental": {
+              "...": "truncated"
+            },
+            "export": {
+              "...": "truncated"
+            },
+            "lib": {
+              "...": "truncated"
+            },
+            "next-devtools": {
+              "...": "truncated"
+            },
+            "pages": {
+              "...": "truncated"
+            },
+            "server": {
+              "...": "truncated"
+            },
+            "shared": {
+              "...": "truncated"
+            },
+            "styled-jsx": {
+              "...": "truncated"
+            },
+            "telemetry": {
+              "...": "truncated"
+            },
+            "trace": {
+              "...": "truncated"
+            }
+          },
+          "experimental": {
+            "testing": {
+              "...": "truncated"
+            },
+            "testmode": {
+              "...": "truncated"
+            }
+          },
+          "font": {
+            "google": {
+              "...": "truncated"
+            },
+            "local": {
+              "...": "truncated"
+            }
+          },
+          "image-types": {},
+          "legacy": {},
+          "navigation-types": {
+            "compat": {
+              "...": "truncated"
+            }
+          },
+          "node_modules": {
+            "postcss": {
+              "...": "truncated"
+            }
+          },
+          "types": {}
+        },
+        "node-domexception": {},
+        "node-exports-info": {
+          "test": {}
+        },
+        "node-fetch": {
+          "@types": {},
+          "src": {
+            "errors": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          }
+        },
+        "node-releases": {
+          "data": {
+            "processed": {
+              "...": "truncated"
+            },
+            "release-schedule": {
+              "...": "truncated"
+            }
+          }
+        },
+        "normalize-svg-path": {},
+        "npm-run-path": {
+          "node_modules": {
+            "path-key": {
+              "...": "truncated"
+            }
+          }
+        },
+        "object-assign": {},
+        "object-inspect": {
+          "example": {},
+          "test": {
+            "browser": {
+              "...": "truncated"
+            }
+          }
+        },
+        "object-keys": {
+          "test": {}
+        },
+        "object-treeify": {
+          "lib": {}
+        },
+        "object.assign": {
+          "dist": {},
+          "test": {}
+        },
+        "object.entries": {
+          "test": {}
+        },
+        "object.fromentries": {
+          "test": {}
+        },
+        "object.groupby": {
+          "test": {}
+        },
+        "object.values": {
+          "test": {}
+        },
+        "on-finished": {},
+        "once": {},
+        "onetime": {},
+        "open": {},
+        "optionator": {
+          "lib": {}
+        },
+        "ora": {
+          "node_modules": {
+            "chalk": {
+              "...": "truncated"
+            }
+          }
+        },
+        "outvariant": {
+          "lib": {}
+        },
+        "own-keys": {
+          "test": {}
+        },
+        "p-limit": {},
+        "p-locate": {},
+        "pako": {
+          "dist": {},
+          "lib": {
+            "utils": {
+              "...": "truncated"
+            },
+            "zlib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "parent-module": {},
+        "parse-json": {},
+        "parse-ms": {},
+        "parse-svg-path": {},
+        "parseurl": {},
+        "path-browserify": {
+          "test": {}
+        },
+        "path-exists": {},
+        "path-key": {},
+        "path-parse": {},
+        "path-to-regexp": {
+          "dist": {},
+          "dist.es2015": {}
+        },
+        "picocolors": {},
+        "picomatch": {
+          "lib": {}
+        },
+        "pkce-challenge": {
+          "dist": {}
+        },
+        "possible-typed-array-names": {
+          "test": {}
+        },
+        "postcss": {
+          "lib": {}
+        },
+        "postcss-selector-parser": {
+          "dist": {
+            "selectors": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          }
+        },
+        "postcss-value-parser": {
+          "lib": {}
+        },
+        "powershell-utils": {},
+        "prelude-ls": {
+          "lib": {}
+        },
+        "pretty-ms": {},
+        "prompts": {
+          "dist": {
+            "dateparts": {
+              "...": "truncated"
+            },
+            "elements": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          },
+          "lib": {
+            "dateparts": {
+              "...": "truncated"
+            },
+            "elements": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            }
+          },
+          "node_modules": {
+            "kleur": {
+              "...": "truncated"
+            }
+          }
+        },
+        "prop-types": {
+          "lib": {}
+        },
+        "proxy-addr": {},
+        "punycode": {},
+        "qs": {
+          "dist": {},
+          "lib": {},
+          "test": {}
+        },
+        "queue": {},
+        "queue-microtask": {},
+        "radix-ui": {
+          "dist": {},
+          "src": {}
+        },
+        "range-parser": {},
+        "raw-body": {},
+        "react": {
+          "cjs": {}
+        },
+        "react-dom": {
+          "cjs": {}
+        },
+        "react-is": {
+          "cjs": {},
+          "umd": {}
+        },
+        "react-redux": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "components": {
+              "...": "truncated"
+            },
+            "connect": {
+              "...": "truncated"
+            },
+            "hooks": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          }
+        },
+        "react-remove-scroll": {
+          "UI": {},
+          "dist": {
+            "es2015": {
+              "...": "truncated"
+            },
+            "es2019": {
+              "...": "truncated"
+            },
+            "es5": {
+              "...": "truncated"
+            }
+          },
+          "sidecar": {}
+        },
+        "react-remove-scroll-bar": {
+          "constants": {},
+          "dist": {
+            "es2015": {
+              "...": "truncated"
+            },
+            "es2019": {
+              "...": "truncated"
+            },
+            "es5": {
+              "...": "truncated"
+            }
+          }
+        },
+        "react-style-singleton": {
+          "dist": {
+            "es2015": {
+              "...": "truncated"
+            },
+            "es2019": {
+              "...": "truncated"
+            },
+            "es5": {
+              "...": "truncated"
+            }
+          }
+        },
+        "recast": {
+          "example": {},
+          "lib": {},
+          "parsers": {}
+        },
+        "recharts": {
+          "es6": {
+            "animation": {
+              "...": "truncated"
+            },
+            "cartesian": {
+              "...": "truncated"
+            },
+            "chart": {
+              "...": "truncated"
+            },
+            "component": {
+              "...": "truncated"
+            },
+            "container": {
+              "...": "truncated"
+            },
+            "context": {
+              "...": "truncated"
+            },
+            "polar": {
+              "...": "truncated"
+            },
+            "shape": {
+              "...": "truncated"
+            },
+            "state": {
+              "...": "truncated"
+            },
+            "synchronisation": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            },
+            "zIndex": {
+              "...": "truncated"
+            }
+          },
+          "lib": {
+            "animation": {
+              "...": "truncated"
+            },
+            "cartesian": {
+              "...": "truncated"
+            },
+            "chart": {
+              "...": "truncated"
+            },
+            "component": {
+              "...": "truncated"
+            },
+            "container": {
+              "...": "truncated"
+            },
+            "context": {
+              "...": "truncated"
+            },
+            "polar": {
+              "...": "truncated"
+            },
+            "shape": {
+              "...": "truncated"
+            },
+            "state": {
+              "...": "truncated"
+            },
+            "synchronisation": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            },
+            "zIndex": {
+              "...": "truncated"
+            }
+          },
+          "types": {
+            "animation": {
+              "...": "truncated"
+            },
+            "cartesian": {
+              "...": "truncated"
+            },
+            "chart": {
+              "...": "truncated"
+            },
+            "component": {
+              "...": "truncated"
+            },
+            "container": {
+              "...": "truncated"
+            },
+            "context": {
+              "...": "truncated"
+            },
+            "polar": {
+              "...": "truncated"
+            },
+            "shape": {
+              "...": "truncated"
+            },
+            "state": {
+              "...": "truncated"
+            },
+            "synchronisation": {
+              "...": "truncated"
+            },
+            "util": {
+              "...": "truncated"
+            },
+            "zIndex": {
+              "...": "truncated"
+            }
+          },
+          "umd": {}
+        },
+        "redux": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "types": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          }
+        },
+        "redux-thunk": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            }
+          },
+          "src": {}
+        },
+        "reflect.getprototypeof": {
+          "test": {}
+        },
+        "regexp.prototype.flags": {
+          "test": {}
+        },
+        "require-directory": {},
+        "require-from-string": {},
+        "reselect": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "autotrackMemoize": {
+              "...": "truncated"
+            },
+            "devModeChecks": {
+              "...": "truncated"
+            },
+            "versionedTypes": {
+              "...": "truncated"
+            }
+          }
+        },
+        "resolve": {
+          "bin": {},
+          "example": {},
+          "lib": {},
+          "test": {
+            "dotdot": {
+              "...": "truncated"
+            },
+            "module_dir": {
+              "...": "truncated"
+            },
+            "node_path": {
+              "...": "truncated"
+            },
+            "pathfilter": {
+              "...": "truncated"
+            },
+            "precedence": {
+              "...": "truncated"
+            },
+            "resolver": {
+              "...": "truncated"
+            },
+            "shadowed_core": {
+              "...": "truncated"
+            }
+          }
+        },
+        "resolve-from": {},
+        "resolve-pkg-maps": {
+          "dist": {}
+        },
+        "restore-cursor": {},
+        "restructure": {
+          "dist": {},
+          "src": {},
+          "test": {}
+        },
+        "rettime": {
+          "build": {},
+          "src": {}
+        },
+        "reusify": {
+          "benchmarks": {}
+        },
+        "router": {
+          "lib": {},
+          "node_modules": {
+            "path-to-regexp": {
+              "...": "truncated"
+            }
+          }
+        },
+        "run-applescript": {},
+        "run-parallel": {},
+        "safe-array-concat": {
+          "test": {}
+        },
+        "safe-buffer": {},
+        "safe-push-apply": {
+          "test": {}
+        },
+        "safe-regex-test": {
+          "test": {}
+        },
+        "safer-buffer": {},
+        "scheduler": {
+          "cjs": {}
+        },
+        "semver": {
+          "bin": {}
+        },
+        "send": {},
+        "serve-static": {},
+        "server-only": {},
+        "set-function-length": {},
+        "set-function-name": {},
+        "set-proto": {
+          "test": {}
+        },
+        "setprototypeof": {
+          "test": {}
+        },
+        "shadcn": {
+          "dist": {
+            "icons": {
+              "...": "truncated"
+            },
+            "mcp": {
+              "...": "truncated"
+            },
+            "preset": {
+              "...": "truncated"
+            },
+            "registry": {
+              "...": "truncated"
+            },
+            "schema": {
+              "...": "truncated"
+            },
+            "utils": {
+              "...": "truncated"
+            }
+          },
+          "node_modules": {
+            "fast-glob": {
+              "...": "truncated"
+            },
+            "glob-parent": {
+              "...": "truncated"
+            },
+            "tsconfig-paths": {
+              "...": "truncated"
+            },
+            "zod": {
+              "...": "truncated"
+            }
+          }
+        },
+        "sharp": {
+          "install": {},
+          "lib": {},
+          "node_modules": {
+            "semver": {
+              "...": "truncated"
+            }
+          },
+          "src": {}
+        },
+        "shebang-command": {},
+        "shebang-regex": {},
+        "side-channel": {
+          "test": {}
+        },
+        "side-channel-list": {
+          "test": {}
+        },
+        "side-channel-map": {
+          "test": {}
+        },
+        "side-channel-weakmap": {
+          "test": {}
+        },
+        "signal-exit": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            },
+            "mjs": {
+              "...": "truncated"
+            }
+          }
+        },
+        "simple-swizzle": {
+          "node_modules": {
+            "is-arrayish": {
+              "...": "truncated"
+            }
+          }
+        },
+        "sisteransi": {
+          "src": {}
+        },
+        "source-map": {
+          "dist": {},
+          "lib": {}
+        },
+        "source-map-js": {
+          "lib": {}
+        },
+        "stable-hash": {
+          "dist": {}
+        },
+        "standardwebhooks": {
+          "dist": {}
+        },
+        "statuses": {},
+        "std-env": {
+          "dist": {}
+        },
+        "stdin-discarder": {},
+        "stop-iteration-iterator": {
+          "test": {}
+        },
+        "strict-event-emitter": {
+          "lib": {}
+        },
+        "string-width": {
+          "node_modules": {
+            "emoji-regex": {
+              "...": "truncated"
+            }
+          }
+        },
+        "string.prototype.includes": {
+          "tests": {}
+        },
+        "string.prototype.matchall": {
+          "test": {}
+        },
+        "string.prototype.repeat": {
+          "tests": {}
+        },
+        "string.prototype.trim": {
+          "test": {}
+        },
+        "string.prototype.trimend": {
+          "test": {}
+        },
+        "string.prototype.trimstart": {
+          "test": {}
+        },
+        "string_decoder": {
+          "lib": {}
+        },
+        "stringify-object": {},
+        "strip-ansi": {},
+        "strip-bom": {},
+        "strip-final-newline": {},
+        "strip-json-comments": {},
+        "styled-jsx": {
+          "dist": {
+            "babel": {
+              "...": "truncated"
+            },
+            "index": {
+              "...": "truncated"
+            },
+            "webpack": {
+              "...": "truncated"
+            }
+          },
+          "lib": {}
+        },
+        "supports-color": {},
+        "supports-preserve-symlinks-flag": {
+          "test": {}
+        },
+        "svg-arc-to-cubic-bezier": {
+          "cjs": {},
+          "dist": {},
+          "modules": {},
+          "src": {}
+        },
+        "tagged-tag": {},
+        "tailwind-merge": {
+          "dist": {
+            "es5": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "lib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "tailwindcss": {
+          "dist": {}
+        },
+        "tapable": {
+          "lib": {}
+        },
+        "tiny-inflate": {
+          "test": {}
+        },
+        "tiny-invariant": {
+          "dist": {
+            "esm": {
+              "...": "truncated"
+            }
+          },
+          "src": {}
+        },
+        "tinyglobby": {
+          "dist": {},
+          "node_modules": {
+            "fdir": {
+              "...": "truncated"
+            },
+            "picomatch": {
+              "...": "truncated"
+            }
+          }
+        },
+        "tldts": {
+          "bin": {},
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            },
+            "es6": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "data": {
+              "...": "truncated"
+            }
+          }
+        },
+        "tldts-core": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            },
+            "es6": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "lookup": {
+              "...": "truncated"
+            }
+          }
+        },
+        "to-regex-range": {},
+        "toidentifier": {},
+        "tough-cookie": {
+          "dist": {}
+        },
+        "ts-api-utils": {
+          "lib": {}
+        },
+        "ts-morph": {
+          "dist": {},
+          "lib": {}
+        },
+        "tsconfig-paths": {
+          "lib": {
+            "__tests__": {
+              "...": "truncated"
+            }
+          },
+          "node_modules": {
+            "json5": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "__tests__": {
+              "...": "truncated"
+            }
+          }
+        },
+        "tslib": {
+          "modules": {}
+        },
+        "tw-animate-css": {
+          "dist": {}
+        },
+        "type-check": {
+          "lib": {}
+        },
+        "type-fest": {
+          "source": {
+            "globals": {
+              "...": "truncated"
+            },
+            "internal": {
+              "...": "truncated"
+            }
+          }
+        },
+        "type-is": {},
+        "typed-array-buffer": {
+          "test": {}
+        },
+        "typed-array-byte-length": {
+          "test": {}
+        },
+        "typed-array-byte-offset": {
+          "test": {}
+        },
+        "typed-array-length": {
+          "test": {}
+        },
+        "typescript": {
+          "bin": {},
+          "lib": {
+            "cs": {
+              "...": "truncated"
+            },
+            "de": {
+              "...": "truncated"
+            },
+            "es": {
+              "...": "truncated"
+            },
+            "fr": {
+              "...": "truncated"
+            },
+            "it": {
+              "...": "truncated"
+            },
+            "ja": {
+              "...": "truncated"
+            },
+            "ko": {
+              "...": "truncated"
+            },
+            "pl": {
+              "...": "truncated"
+            },
+            "pt-br": {
+              "...": "truncated"
+            },
+            "ru": {
+              "...": "truncated"
+            },
+            "tr": {
+              "...": "truncated"
+            },
+            "zh-cn": {
+              "...": "truncated"
+            },
+            "zh-tw": {
+              "...": "truncated"
+            }
+          }
+        },
+        "typescript-eslint": {
+          "dist": {}
+        },
+        "unbox-primitive": {
+          "test": {}
+        },
+        "undici-types": {},
+        "unicode-properties": {
+          "dist": {}
+        },
+        "unicode-trie": {
+          "node_modules": {
+            "pako": {
+              "...": "truncated"
+            }
+          },
+          "test": {}
+        },
+        "unicorn-magic": {},
+        "universalify": {},
+        "unpipe": {},
+        "unrs-resolver": {},
+        "until-async": {
+          "lib": {},
+          "src": {}
+        },
+        "update-browserslist-db": {},
+        "uri-js": {
+          "dist": {
+            "es5": {
+              "...": "truncated"
+            },
+            "esnext": {
+              "...": "truncated"
+            }
+          }
+        },
+        "use-callback-ref": {
+          "dist": {
+            "es2015": {
+              "...": "truncated"
+            },
+            "es2019": {
+              "...": "truncated"
+            },
+            "es5": {
+              "...": "truncated"
+            }
+          }
+        },
+        "use-sidecar": {
+          "dist": {
+            "es2015": {
+              "...": "truncated"
+            },
+            "es2019": {
+              "...": "truncated"
+            },
+            "es5": {
+              "...": "truncated"
+            }
+          }
+        },
+        "use-sync-external-store": {
+          "cjs": {
+            "use-sync-external-store-shim": {
+              "...": "truncated"
+            }
+          },
+          "shim": {}
+        },
+        "util-deprecate": {},
+        "validate-npm-package-name": {
+          "lib": {}
+        },
+        "vary": {},
+        "victory-vendor": {
+          "es": {},
+          "lib": {},
+          "lib-vendor": {
+            "d3-array": {
+              "...": "truncated"
+            },
+            "d3-color": {
+              "...": "truncated"
+            },
+            "d3-ease": {
+              "...": "truncated"
+            },
+            "d3-format": {
+              "...": "truncated"
+            },
+            "d3-interpolate": {
+              "...": "truncated"
+            },
+            "d3-path": {
+              "...": "truncated"
+            },
+            "d3-scale": {
+              "...": "truncated"
+            },
+            "d3-shape": {
+              "...": "truncated"
+            },
+            "d3-time": {
+              "...": "truncated"
+            },
+            "d3-time-format": {
+              "...": "truncated"
+            },
+            "d3-timer": {
+              "...": "truncated"
+            },
+            "d3-voronoi": {
+              "...": "truncated"
+            },
+            "internmap": {
+              "...": "truncated"
+            }
+          }
+        },
+        "vite-compatible-readable-stream": {
+          "lib": {
+            "internal": {
+              "...": "truncated"
+            }
+          }
+        },
+        "web-streams-polyfill": {
+          "dist": {
+            "types": {
+              "...": "truncated"
+            }
+          },
+          "es2018": {},
+          "es6": {},
+          "ponyfill": {
+            "es2018": {
+              "...": "truncated"
+            },
+            "es6": {
+              "...": "truncated"
+            }
+          }
+        },
+        "which": {
+          "bin": {}
+        },
+        "which-boxed-primitive": {
+          "test": {}
+        },
+        "which-builtin-type": {
+          "test": {}
+        },
+        "which-collection": {
+          "test": {}
+        },
+        "which-typed-array": {
+          "test": {}
+        },
+        "word-wrap": {},
+        "wrap-ansi": {
+          "node_modules": {
+            "ansi-regex": {
+              "...": "truncated"
+            },
+            "emoji-regex": {
+              "...": "truncated"
+            },
+            "string-width": {
+              "...": "truncated"
+            },
+            "strip-ansi": {
+              "...": "truncated"
+            }
+          }
+        },
+        "wrappy": {},
+        "wsl-utils": {},
+        "y18n": {
+          "build": {
+            "lib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "yallist": {},
+        "yargs": {
+          "build": {
+            "lib": {
+              "...": "truncated"
+            }
+          },
+          "helpers": {},
+          "lib": {
+            "platform-shims": {
+              "...": "truncated"
+            }
+          },
+          "locales": {},
+          "node_modules": {
+            "ansi-regex": {
+              "...": "truncated"
+            },
+            "emoji-regex": {
+              "...": "truncated"
+            },
+            "string-width": {
+              "...": "truncated"
+            },
+            "strip-ansi": {
+              "...": "truncated"
+            }
+          }
+        },
+        "yargs-parser": {
+          "build": {
+            "lib": {
+              "...": "truncated"
+            }
+          }
+        },
+        "yocto-queue": {},
+        "yoctocolors": {},
+        "yoctocolors-cjs": {},
+        "yoga-layout": {
+          "dist": {
+            "binaries": {
+              "...": "truncated"
+            },
+            "src": {
+              "...": "truncated"
+            }
+          },
+          "src": {
+            "generated": {
+              "...": "truncated"
+            }
+          }
+        },
+        "zod": {
+          "locales": {},
+          "mini": {},
+          "src": {
+            "locales": {
+              "...": "truncated"
+            },
+            "mini": {
+              "...": "truncated"
+            },
+            "v3": {
+              "...": "truncated"
+            },
+            "v4": {
+              "...": "truncated"
+            },
+            "v4-mini": {
+              "...": "truncated"
+            }
+          },
+          "v3": {
+            "helpers": {
+              "...": "truncated"
+            },
+            "locales": {
+              "...": "truncated"
+            }
+          },
+          "v4": {
+            "classic": {
+              "...": "truncated"
+            },
+            "core": {
+              "...": "truncated"
+            },
+            "locales": {
+              "...": "truncated"
+            },
+            "mini": {
+              "...": "truncated"
+            }
+          },
+          "v4-mini": {}
+        },
+        "zod-to-json-schema": {
+          "dist": {
+            "cjs": {
+              "...": "truncated"
+            },
+            "esm": {
+              "...": "truncated"
+            },
+            "types": {
+              "...": "truncated"
+            }
+          }
+        },
+        "zod-validation-error": {
+          "v3": {},
+          "v4": {}
+        }
+      },
+      "public": {}
+    },
+    "yamupata-logo.svg": ".svg",
+    "yamupata_analysis_20260319_164804.json": ".json"
+  },
+  "file_types": {
+    ".js": 18657,
+    ".py": 9680,
+    ".pyc": 9420,
+    ".ts": 7961,
+    ".map": 7911,
+    "": 2736,
+    ".mjs": 1673,
+    ".json": 1626,
+    ".md": 1573,
+    ".mts": 870,
+    ".cjs": 451,
+    ".pyi": 344,
+    ".cts": 314,
+    ".txt": 214,
+    ".yml": 158,
+    ".jsx": 147,
+    ".typed": 142,
+    ".so": 93,
+    ".h": 83,
+    ".f90": 61
+  },
+  "symbols": {
+    "by_type": {
+      "constant": 12638,
+      "class": 36297,
+      "function": 65841
+    },
+    "top_classes": [
+      {
+        "name": "YamupataAnalyzer",
+        "module": "deepseek_python_20260319_109b09",
+        "bases": []
+      },
+      {
+        "name": "Config",
+        "module": "deploy_intelligence",
+        "bases": []
+      },
+      {
+        "name": "IntelligenceDeployer",
+        "module": "deploy_intelligence",
+        "bases": []
+      },
+      {
+        "name": "CustomFormatter",
+        "module": "deploy_intelligence",
+        "bases": []
+      },
+      {
+        "name": "YamupataAnalyzer",
+        "module": "deepseek_python_20260319_7be59c",
+        "bases": []
+      },
+      {
+        "name": "Config",
+        "module": "deploy_intelligence_fixed",
+        "bases": []
+      },
+      {
+        "name": "IntelligenceDeployer",
+        "module": "deploy_intelligence_fixed",
+        "bases": []
+      },
+      {
+        "name": "ColoredFormatter",
+        "module": "deploy_intelligence_fixed",
+        "bases": []
+      },
+      {
+        "name": "AssetCreate",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "AssetResponse",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "ContractCreate",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "ContractResponse",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "AlertResponse",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "GlobalResilienceScore",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "ConnectionManager",
+        "module": "backend.server",
+        "bases": []
+      },
+      {
+        "name": "ProfessionalCreate",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "ProfessionalResponse",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "ProcurementCreate",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "BidCreate",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      },
+      {
+        "name": "ProcurementResponse",
+        "module": "backend.server",
+        "bases": [
+          "BaseModel"
+        ]
+      }
+    ],
+    "top_functions": [
+      {
+        "name": "main",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "()"
+      },
+      {
+        "name": "run_full_analysis",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "analyze_folder_structure",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "detect_frontend_framework",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "detect_backend_framework",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "analyze_api_routes",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "analyze_authentication",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "analyze_database_configs",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "analyze_dependencies",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "check_environment_files",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "test_apis",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "detect_base_url",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "generate_integration_recommendations",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "save_report",
+        "module": "deepseek_python_20260319_109b09",
+        "signature": "(self)"
+      },
+      {
+        "name": "setup_logging",
+        "module": "deploy_intelligence",
+        "signature": "(verbose)"
+      },
+      {
+        "name": "run_command",
+        "module": "deploy_intelligence",
+        "signature": "(cmd, check, capture)"
+      },
+      {
+        "name": "run_psql",
+        "module": "deploy_intelligence",
+        "signature": "(sql, capture)"
+      },
+      {
+        "name": "run_psql_file",
+        "module": "deploy_intelligence",
+        "signature": "(filepath)"
+      },
+      {
+        "name": "check_docker_running",
+        "module": "deploy_intelligence",
+        "signature": "()"
+      },
+      {
+        "name": "main",
+        "module": "deploy_intelligence",
+        "signature": "()"
+      }
+    ],
+    "constants": [
+      {
+        "name": "COMPOSE_FILE",
+        "module": "update_ports"
+      },
+      {
+        "name": "BACKUP_FILE",
+        "module": "update_ports"
+      },
+      {
+        "name": "PROJECT_ROOT",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "SQL_DIR",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "INTELLIGENCE_DIR",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "DB_NAME",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "DB_USER",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "DB_PASSWORD",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "DB_HOST",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "DB_PORT",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "DOCKER_COMPOSE_FILE",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "REQUIRED_SQL_FILES",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "REQUIRED_PYTHON_FILES",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "REQUIRED_DOCKER_FILES",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "VERIFICATION_QUERIES",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "FORMATS",
+        "module": "deploy_intelligence"
+      },
+      {
+        "name": "CONFIG",
+        "module": "setup_staging1"
+      },
+      {
+        "name": "CONFIG",
+        "module": "setup_staging"
+      },
+      {
+        "name": "PROJECT_ROOT",
+        "module": "deploy_intelligence_fixed"
+      },
+      {
+        "name": "SQL_DIR",
+        "module": "deploy_intelligence_fixed"
+      }
+    ]
+  },
+  "imports": {
+    "top_imports": [
+      {
+        "module": "typing",
+        "count": 19368
+      },
+      {
+        "module": "stripe",
+        "count": 18894
+      },
+      {
+        "module": "typing_extensions",
+        "count": 6889
+      },
+      {
+        "module": "pymongo",
+        "count": 3257
+      },
+      {
+        "module": "pip",
+        "count": 3104
+      },
+      {
+        "module": "langchain_core",
+        "count": 3085
+      },
+      {
+        "module": "__future__",
+        "count": 2635
+      },
+      {
+        "module": "collections",
+        "count": 2632
+      },
+      {
+        "module": "numpy",
+        "count": 2357
+      },
+      {
+        "module": "telegram",
+        "count": 1892
+      },
+      {
+        "module": "langgraph",
+        "count": 1672
+      },
+      {
+        "module": "sentry_sdk",
+        "count": 1667
+      },
+      {
+        "module": "redis",
+        "count": 1606
+      },
+      {
+        "module": "pydantic",
+        "count": 1519
+      },
+      {
+        "module": "dns",
+        "count": 1398
+      },
+      {
+        "module": "types",
+        "count": 1185
+      },
+      {
+        "module": "sys",
+        "count": 1053
+      },
+      {
+        "module": "sql",
+        "count": 1009
+      },
+      {
+        "module": "datetime",
+        "count": 1000
+      },
+      {
+        "module": "passlib",
+        "count": 995
+      }
+    ],
+    "external": 128475,
+    "internal": 1009
+  },
+  "discovered_patterns": {
+    "api_functions": [],
+    "database_strings": [
+      {
+        "value": "Find database configuration",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "database",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "\ud83d\udcbe Analyzing database configuration...",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "database",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "database",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "  \u2705 Database config found: ",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "\ud83d\uddc4\ufe0f Existing database detected - we'll create separate tables with prefix 'intel_' to avoid conflicts",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "has_database",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "Database: ",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      },
+      {
+        "value": "database",
+        "file": "/home/moust/yamupata/deepseek_python_20260319_109b09.py"
+      }
+    ],
+    "ai_imports": [
+      {
+        "source": "yamupata_integrations.llm.LlmChat",
+        "module": "integration_test"
+      },
+      {
+        "source": "yamupata_integrations.llm.schema.UserMessage",
+        "module": "integration_test"
+      },
+      {
+        "source": "yamupata_integrations.llm.schema.LlmModel",
+        "module": "integration_test"
+      },
+      {
+        "source": "yamupata_integrations.llm.LlmChat",
+        "module": "governance_test"
+      },
+      {
+        "source": "yamupata_integrations.llm.schema.UserMessage",
+        "module": "governance_test"
+      },
+      {
+        "source": "yamupata_integrations.llm.schema.LlmModel",
+        "module": "governance_test"
+      },
+      {
+        "source": "deps.EMERGENT_LLM_KEY",
+        "module": "backend.server"
+      },
+      {
+        "source": "yamupata_integrations.llm.chat.LlmChat",
+        "module": "backend.server_backup"
+      },
+      {
+        "source": "yamupata_integrations.llm.chat.UserMessage",
+        "module": "backend.server_backup"
+      },
+      {
+        "source": "yamupata_integrations.llm.chat.LlmChat",
+        "module": "backend.server_backup"
+      },
+      {
+        "source": "yamupata_integrations.llm.chat.UserMessage",
+        "module": "backend.server_backup"
+      },
+      {
+        "source": "yamupata_integrations.llm.chat.LlmChat",
+        "module": "backend.server_backup"
+      },
+      {
+        "source": "yamupata_integrations.llm.chat.UserMessage",
+        "module": "backend.server_backup"
+      },
+      {
+        "source": "yamupata_integrations.llm.chat.LlmChat",
+        "module": "backend.server_backup"
+      },
+      {
+        "source": "yamupata_integrations.llm.chat.UserMessage",
+        "module": "backend.server_backup"
+      },
+      {
+        "source": "deps.EMERGENT_LLM_KEY",
+        "module": "analysis.server_backup"
+      },
+      {
+        "source": "deps.EMERGENT_LLM_KEY",
+        "module": "backups.backend_backup_20260329_214709.server"
+      },
+      {
+        "source": "emergentintegrations.llm.chat.LlmChat",
+        "module": "backups.backend_backup_20260329_214709.server_backup"
+      },
+      {
+        "source": "emergentintegrations.llm.chat.UserMessage",
+        "module": "backups.backend_backup_20260329_214709.server_backup"
+      },
+      {
+        "source": "emergentintegrations.llm.chat.LlmChat",
+        "module": "backups.backend_backup_20260329_214709.server_backup"
+      }
+    ],
+    "top_decorators": [
+      [
+        "property",
+        5720
+      ],
+      [
+        "classmethod",
+        2991
+      ],
+      [
+        "overload",
+        1611
+      ],
+      [
+        "cached_property",
+        834
+      ],
+      [
+        "abstractmethod",
+        805
+      ],
+      [
+        "staticmethod",
+        703
+      ],
+      [
+        "override",
+        623
+      ],
+      [
+        "dataclass",
+        194
+      ],
+      [
+        "contextmanager",
+        142
+      ],
+      [
+        "_generative",
+        87
+      ]
+    ]
+  }
+}

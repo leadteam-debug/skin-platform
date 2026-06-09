@@ -1,0 +1,67 @@
+# schema/schema.yaml - Master platform schema
+version: "1.0.0"
+
+types:
+  Site:
+    fields:
+      name: { type: string, required: true }
+      latitude: { type: float, required: true, min: -90, max: 90 }
+      longitude: { type: float, required: true, min: -180, max: 180 }
+      elevation: { type: float, required: false, default: 0 }
+      timezone: { type: string, required: true }
+      albedo: { type: float, required: false, default: 0.25 }
+      terrain: { type: string, required: false }
+
+  Technology:
+    fields:
+      module_tilt: { type: float, required: true, min: 0, max: 90 }
+      capacity_dc_mw: { type: float, required: true, min: 0 }
+      module_type: { type: string, enum: [mono_si, poly_si, cdte, cigs], required: false }
+      module_azimuth: { type: float, required: false, default: 180 }
+      inverter_type: { type: string, enum: [central, string, micro], required: false }
+      mounting_type: { type: string, enum: [fixed_tilt, single_axis, dual_axis], required: false }
+      # Note: module_model and inverter_model are EXCLUDED - use metadata instead
+
+  Weather:
+    fields:
+      source: { type: string, enum: [pvgis, nsrdb, era5, solargis, user], required: false }
+      year: { type: int, required: false, min: 2000, max: 2030 }
+      use_clearsky: { type: bool, required: false, default: false }
+
+  Loss:
+    fields:
+      soiling: { type: float, required: false, default: 0.02 }
+      shading: { type: float, required: false, default: 0.03 }
+      mismatch: { type: float, required: false, default: 0.02 }
+      wiring: { type: float, required: false, default: 0.01 }
+      availability: { type: float, required: false, default: 0.97 }
+      degradation_annual: { type: float, required: false, default: 0.005 }
+
+  Finance:
+    fields:
+      discount_rate: { type: float, required: false, default: 0.10 }
+      debt_ratio: { type: float, required: false, default: 0.70 }
+      debt_interest: { type: float, required: false, default: 0.08 }
+      tax_rate: { type: float, required: false, default: 0.25 }
+      analysis_period_years: { type: int, required: false, default: 20 }
+
+  WeatherProvenance:
+    fields:
+      validation_status: { type: string, enum: [pending, provisional, confident, degraded, conflict, blocked], required: true }
+      consensus_confidence: { type: float, required: true, min: 0, max: 1 }
+      sources_used: { type: list, items: { type: string }, required: true }
+      raw_data_hashes: { type: map, key: string, value: string, required: false }
+
+  AssumptionBundle:
+    fields:
+      bundle_id: { type: string, required: true }
+      version: { type: int, required: true, default: 1 }
+      created_at: { type: datetime, required: true }
+      created_by: { type: string, required: false, default: "system" }
+      description: { type: string, required: false }
+      site: { type: Site, required: true }
+      technology: { type: Technology, required: true }
+      losses: { type: Loss, required: true }
+      weather: { type: Weather, required: true }
+      finance: { type: Finance, required: false }
+      weather_provenance: { type: WeatherProvenance, required: false }

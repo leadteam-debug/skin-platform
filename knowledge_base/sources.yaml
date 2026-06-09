@@ -1,0 +1,46 @@
+Certainly! Below is an example of a `sources.yaml` file that includes technical, financial, and legal sources. This format can be used for various purposes, such as storing references or citing sources in a structured manner.
+
+```yaml
+knowledge_base:
+  sources:
+    - name: TechCrunch
+      description: A leading technology news site providing insights into the tech industry.
+      type: Technical
+      url: https://techcrunch.com/
+
+    - name: GitHub Blog
+      description: Official blog of GitHub, offering updates and best practices for developers.
+      type: Technical
+      url: https://github.blog/
+
+    - name: Bloomberg
+      description: A leading source of financial news and information with a global perspective.
+      type: Financial
+      url: https://www.bloomberg.com/
+
+    - name: Reuters
+      description: A trusted international news agency providing real-time financial updates.
+      type: Financial
+      url: https://www.reuters.com/
+
+    - name: U.S. Securities and Exchange Commission (SEC)
+      description: Official website for the SEC, offering regulatory filings and information.
+      type: Legal
+      url: https://www.sec.gov/
+
+    - name: Internal Revenue Service (IRS)
+      description: Official IRS site providing tax law and regulations.
+      type: Legal
+      url: https://www.irs.gov/
+```
+
+### Explanation:
+- **knowledge_base:** The top-level key that contains all the source information.
+- **sources:** A list of individual sources.
+- Each source is defined with the following keys:
+  - `name`: The name of the source (e.g., TechCrunch).
+  - `description`: A brief description of the source.
+  - `type`: The category/type of the source, which can be Technical, Financial, or Legal.
+  - `url`: The URL where the source can be accessed.
+
+You can expand this list by adding more sources as needed. This structure helps in organizing and retrieving information efficiently based on the type of content required.

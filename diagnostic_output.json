@@ -1,0 +1,288 @@
+{
+  "timestamp": "2026-05-25T11:53:40.789983Z",
+  "root": "/mnt/c/Users/moust/Documents/skin/platform",
+  "summary": {
+    "Data": {
+      "score": 7.1,
+      "state": "NOT_READY"
+    },
+    "Technical": {
+      "score": 33.3,
+      "state": "NOT_READY"
+    },
+    "Finance": {
+      "score": 33.3,
+      "state": "NOT_READY"
+    },
+    "Document": {
+      "score": 25.0,
+      "state": "NOT_READY"
+    },
+    "AI/Ollama": {
+      "score": 83.3,
+      "state": "PARTIAL"
+    },
+    "Governance": {
+      "score": 40.0,
+      "state": "NOT_READY"
+    }
+  },
+  "results": [
+    {
+      "layer": "Data",
+      "check": "Repository folders",
+      "status": "FAIL",
+      "detail": "Missing folders: config",
+      "severity": "high",
+      "action": "Create missing top-level platform folders and standardize structure."
+    },
+    {
+      "layer": "Data",
+      "check": "Scenario meta schema",
+      "status": "FAIL",
+      "detail": "Not found.",
+      "severity": "high",
+      "action": "Create scenario meta schema."
+    },
+    {
+      "layer": "Data",
+      "check": "Scenario inputs schema",
+      "status": "FAIL",
+      "detail": "Not found.",
+      "severity": "high",
+      "action": "Create scenario inputs schema."
+    },
+    {
+      "layer": "Data",
+      "check": "Evidence schema",
+      "status": "FAIL",
+      "detail": "Not found.",
+      "severity": "high",
+      "action": "Create evidence schema."
+    },
+    {
+      "layer": "Data",
+      "check": "Assumptions register",
+      "status": "FAIL",
+      "detail": "Not found.",
+      "severity": "high",
+      "action": "Create assumptions register."
+    },
+    {
+      "layer": "Data",
+      "check": "Scenario manifest",
+      "status": "FAIL",
+      "detail": "Not found.",
+      "severity": "high",
+      "action": "Create scenario manifest."
+    },
+    {
+      "layer": "Data",
+      "check": "Git initialized",
+      "status": "WARN",
+      "detail": "Git repository not detected.",
+      "severity": "medium",
+      "action": "Initialize git and commit a baseline architecture snapshot."
+    },
+    {
+      "layer": "Technical",
+      "check": "Python package: pvlib",
+      "status": "FAIL",
+      "detail": "Missing.",
+      "severity": "high",
+      "action": "Install Python dependency: pvlib"
+    },
+    {
+      "layer": "Technical",
+      "check": "Python package: numpy",
+      "status": "FAIL",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Install Python dependency: numpy"
+    },
+    {
+      "layer": "Technical",
+      "check": "Python package: pandas",
+      "status": "FAIL",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Install Python dependency: pandas"
+    },
+    {
+      "layer": "Technical",
+      "check": "Python package: scipy",
+      "status": "FAIL",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Install Python dependency: scipy"
+    },
+    {
+      "layer": "Technical",
+      "check": "Python package: requests",
+      "status": "PASS",
+      "detail": "Importable.",
+      "severity": "medium",
+      "action": ""
+    },
+    {
+      "layer": "Technical",
+      "check": "Python package: xarray",
+      "status": "FAIL",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Install Python dependency: xarray"
+    },
+    {
+      "layer": "Technical",
+      "check": "Python package: PySAM",
+      "status": "WARN",
+      "detail": "Optional for bankable mode; not installed.",
+      "severity": "low",
+      "action": "Install PySAM when bankable mode starts."
+    },
+    {
+      "layer": "Technical",
+      "check": "Code file: pv_engine.py",
+      "status": "WARN",
+      "detail": "Not found.",
+      "severity": "medium",
+      "action": "Add or rename technical module for pv_engine.py"
+    },
+    {
+      "layer": "Technical",
+      "check": "Code file: technical_engine.py",
+      "status": "WARN",
+      "detail": "Not found.",
+      "severity": "medium",
+      "action": "Add or rename technical module for technical_engine.py"
+    },
+    {
+      "layer": "Technical",
+      "check": "Code file: weather_fetch.py",
+      "status": "WARN",
+      "detail": "Not found.",
+      "severity": "medium",
+      "action": "Add or rename technical module for weather_fetch.py"
+    },
+    {
+      "layer": "Technical",
+      "check": "Code file: weather_normalize.py",
+      "status": "WARN",
+      "detail": "Not found.",
+      "severity": "medium",
+      "action": "Add or rename technical module for weather_normalize.py"
+    },
+    {
+      "layer": "Technical",
+      "check": "Code file: weather_validate.py",
+      "status": "WARN",
+      "detail": "Not found.",
+      "severity": "medium",
+      "action": "Add or rename technical module for weather_validate.py"
+    },
+    {
+      "layer": "Finance",
+      "check": "Mapping spec",
+      "status": "FAIL",
+      "detail": "Missing.",
+      "severity": "high",
+      "action": "Create mapping spec."
+    },
+    {
+      "layer": "Finance",
+      "check": "Finance engine",
+      "status": "WARN",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Create finance engine."
+    },
+    {
+      "layer": "Finance",
+      "check": "Finance assumptions",
+      "status": "WARN",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Create finance assumptions."
+    },
+    {
+      "layer": "Document",
+      "check": "Templates",
+      "status": "FAIL",
+      "detail": "No templates found.",
+      "severity": "high",
+      "action": "Add technical memo, financial summary, and risk narrative templates."
+    },
+    {
+      "layer": "Document",
+      "check": "PDF export",
+      "status": "WARN",
+      "detail": "No PDF export library found.",
+      "severity": "medium",
+      "action": "Install WeasyPrint or ReportLab."
+    },
+    {
+      "layer": "AI/Ollama",
+      "check": "Ollama installed",
+      "status": "PASS",
+      "detail": "ollama version is 0.20.7",
+      "severity": "medium",
+      "action": "Install Ollama for local model workflows."
+    },
+    {
+      "layer": "AI/Ollama",
+      "check": "Ollama models",
+      "status": "PASS",
+      "detail": "Model list available.",
+      "severity": "medium",
+      "action": ""
+    },
+    {
+      "layer": "AI/Ollama",
+      "check": "Prompt templates",
+      "status": "WARN",
+      "detail": "1 prompt asset(s) found.",
+      "severity": "medium",
+      "action": "Create at least 4 prompt templates for core use cases."
+    },
+    {
+      "layer": "Governance",
+      "check": "Feature registry",
+      "status": "WARN",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Create feature registry."
+    },
+    {
+      "layer": "Governance",
+      "check": "Tier limits",
+      "status": "WARN",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Create tier limits."
+    },
+    {
+      "layer": "Governance",
+      "check": "Pricing content",
+      "status": "WARN",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Create pricing content."
+    },
+    {
+      "layer": "Governance",
+      "check": "Certifiable spec",
+      "status": "WARN",
+      "detail": "Missing.",
+      "severity": "medium",
+      "action": "Create certifiable spec."
+    },
+    {
+      "layer": "Governance",
+      "check": "Audit artifacts",
+      "status": "FAIL",
+      "detail": "No audit artifacts found.",
+      "severity": "high",
+      "action": "Implement append-only audit logs and per-scenario run logs."
+    }
+  ]
+}

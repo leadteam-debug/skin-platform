@@ -1,0 +1,12 @@
+{
+  "modules": {
+    "JKM565N-72HL4-V": 17699
+  },
+  "inverters": {
+    "SUN2000-200KTL-H2": 88
+  },
+  "racking_kg": 265485,
+  "dc_cable_meters": 44247.5,
+  "ac_cable_meters": 2000.0,
+  "combiner_boxes": 88
+}

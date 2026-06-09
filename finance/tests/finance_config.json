@@ -1,0 +1,71 @@
+{
+  "revenue": {
+    "ppa_price_usd_per_mwh": 45.00,
+    "ppa_escalation_rate": 0.01,
+    "merchant_percentage": 0.0,
+    "curtailment_rate": 0.02
+  },
+  "capex": {
+    "total_capex_usd": 1200000,
+    "capex_per_kw_usd": 1200,
+    "module_cost_usd": 400000,
+    "inverter_cost_usd": 100000,
+    "balance_of_system_usd": 300000,
+    "engineering_procurement_construction_usd": 300000,
+    "development_cost_usd": 50000,
+    "contingency_percentage": 0.1,
+    "construction_months": 12,
+    "drawdown_profile": [0.5, 0.5]
+  },
+  "opex": {
+    "fixed_opex_usd_per_kw_per_year": 15.00,
+    "variable_opex_usd_per_mwh": 3.50,
+    "insurance_usd_per_year": 10000,
+    "land_lease_usd_per_year": 5000,
+    "admin_overhead_usd_per_year": 15000,
+    "opex_escalation_rate": 0.02
+  },
+  "debt": {
+    "debt_percentage": 0.7,
+    "interest_rate_nominal": 0.08,
+    "tenor_years": 15,
+    "grace_period_years": 2,
+    "repayment_type": "annuity",
+    "dscr_target": 1.35,
+    "dscr_min": 1.25
+  },
+  "equity": {
+    "equity_percentage": 0.3,
+    "target_irr_percentage": 0.12,
+    "dividend_payout_ratio": 0.6,
+    "holding_period_years": 20
+  },
+  "tax": {
+    "corporate_tax_rate": 0.21,
+    "tax_holiday_years": 0,
+    "depreciation_method": "straight_line",
+    "depreciation_years": 20,
+    "withholding_tax_rate": 0.0,
+    "vat_rate": 0.0
+  },
+  "esg": {
+    "grid_emission_factor_kg_co2_per_mwh": 450,
+    "land_use_hectares": 2.5,
+    "water_usage_m3_per_mwh": 0.5,
+    "jobs_direct_construction": 50,
+    "jobs_direct_operations": 5,
+    "local_content_percentage": 0.6
+  },
+  "macro": {
+    "inflation_rate": 0.025,
+    "discount_rate_nominal": 0.08,
+    "currency": "USD",
+    "fx_rate_to_usd": 1.0
+  },
+  "labor_capital": {
+    "labor_intensity_ratio": 0.25,
+    "capital_intensity_ratio": 0.75,
+    "local_labor_percentage": 0.7,
+    "skill_development_training_usd": 50000
+  }
+}

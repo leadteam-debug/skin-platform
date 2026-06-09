@@ -1,0 +1,132 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SKIN Finance Dashboard Output",
+  "type": "object",
+  "required": ["project_info", "technical_summary", "financial_summary", "investor_returns", "unconventional_metrics"],
+  
+  "properties": {
+    "project_info": {
+      "type": "object",
+      "properties": {
+        "project_name": {"type": "string"},
+        "scenario_id": {"type": "string"},
+        "currency": {"type": "string"},
+        "analysis_date": {"type": "string", "format": "date-time"},
+        "analysis_type": {"type": "string", "enum": ["debt", "equity", "bespoke", "government"]}
+      }
+    },
+    
+    "technical_summary": {
+      "type": "object",
+      "properties": {
+        "capacity_mw": {"type": "number"},
+        "annual_energy_gwh": {"type": "number"},
+        "capacity_factor_pct": {"type": "number"},
+        "p50_energy_gwh": {"type": "number"},
+        "p90_energy_gwh": {"type": "number"}
+      }
+    },
+    
+    "financial_summary": {
+      "type": "object",
+      "properties": {
+        "total_capex_usd": {"type": "number"},
+        "capex_per_kw_usd": {"type": "number"},
+        "annual_opex_usd": {"type": "number"},
+        "lcoe_usd_per_mwh": {"type": "number"},
+        "debt_percentage": {"type": "number"},
+        "equity_percentage": {"type": "number"},
+        "debt_amount_usd": {"type": "number"},
+        "equity_amount_usd": {"type": "number"},
+        "dscr_min": {"type": "number"},
+        "dscr_avg": {"type": "number"},
+        "llcr_min": {"type": "number"}
+      }
+    },
+    
+    "investor_returns": {
+      "type": "object",
+      "properties": {
+        "equity_irr_pct": {"type": "number"},
+        "equity_npv_usd": {"type": "number"},
+        "equity_moic": {"type": "number"},
+        "payback_years": {"type": "number"},
+        "project_irr_pct": {"type": "number"},
+        "project_npv_usd": {"type": "number"}
+      }
+    },
+    
+    "unconventional_metrics": {
+      "type": "object",
+      "properties": {
+        "government": {
+          "type": "object",
+          "properties": {
+            "total_tax_revenue_usd": {"type": "number"},
+            "tax_revenue_npv_usd": {"type": "number"},
+            "corporate_tax_usd": {"type": "number"},
+            "vat_usd": {"type": "number"},
+            "royalties_usd": {"type": "number"}
+          }
+        },
+        "employment": {
+          "type": "object",
+          "properties": {
+            "direct_jobs_construction": {"type": "integer"},
+            "direct_jobs_operations": {"type": "integer"},
+            "indirect_jobs": {"type": "integer"},
+            "jobs_per_mw": {"type": "number"},
+            "local_content_pct": {"type": "number"},
+            "labor_intensity_ratio": {"type": "number"}
+          }
+        },
+        "environmental": {
+          "type": "object",
+          "properties": {
+            "annual_co2_avoided_tons": {"type": "number"},
+            "lifetime_co2_avoided_tons": {"type": "number"},
+            "carbon_abatement_cost_usd_per_ton": {"type": "number"},
+            "land_use_hectares": {"type": "number"},
+            "water_usage_m3_per_year": {"type": "number"}
+          }
+        },
+        "sovereign_wealth": {
+          "type": "object",
+          "properties": {
+            "swf_investment_usd": {"type": "number"},
+            "swf_expected_return_pct": {"type": "number"},
+            "strategic_alignment": {"type": "string"}
+          }
+        }
+      }
+    },
+    
+    "cashflow_tables": {
+      "type": "object",
+      "properties": {
+        "annual_cashflows_csv": {"type": "string"},
+        "debt_schedule_csv": {"type": "string"},
+        "tax_schedule_csv": {"type": "string"}
+      }
+    },
+    
+    "sensitivity_analysis": {
+      "type": "object",
+      "properties": {
+        "energy_variation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scenario": {"type": "string"},
+              "irr_pct": {"type": "number"},
+              "npv_usd": {"type": "number"}
+            }
+          }
+        },
+        "capex_variation": {"type": "array"},
+        "debt_rate_variation": {"type": "array"}
+      }
+    }
+  }
+}

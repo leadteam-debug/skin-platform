@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Vector databases (LARGE - don't upload)
+data/vector_db/
+data/embeddings/
+*.chroma
+
+# Model files
+*.bin
+*.safetensors
+*.gguf
+
+# Cache
+__pycache__/
+.cache/
+.ipynb_checkpoints/
+
+# Environment
+.env
+.ollama/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,265 @@
+{
+  "timestamp": "2026-05-25T17:35:14.823454",
+  "files_examined": [
+    "/mnt/c/Users/moust/Documents/skin/platform/yamupata_dynamic_discovery.json",
+    "/mnt/c/Users/moust/Documents/skin/platform/yamupata_explorer.py",
+    "/mnt/c/Users/moust/Documents/skin/platform/yamupata_understanding.py",
+    "/mnt/c/Users/moust/Documents/skin/platform/finance/structures/sovereign_ppp.py",
+    "/mnt/c/Users/moust/Documents/skin/platform/finance/unconventional/sovereign_wealth.py",
+    "/mnt/c/Users/moust/Documents/skin/platform/scripts/curious_explorer.py",
+    "/mnt/c/Users/moust/Documents/skin/platform/finance/outputs/dashboard.py",
+    "/mnt/c/Users/moust/Documents/skin/platform/finance/schemas/finance_inputs.py",
+    "/mnt/c/Users/moust/Documents/skin/platform/tests/integration/fixtures/create_test_data.py"
+  ],
+  "modules": {
+    "/mnt/c/Users/moust/Documents/skin/platform/yamupata_dynamic_discovery.json": {
+      "name": "yamupata_dynamic_discovery.json",
+      "purpose": "Dynamic discovery output - contains YAMUPATA findings",
+      "key_functions": [],
+      "key_classes": []
+    },
+    "/mnt/c/Users/moust/Documents/skin/platform/yamupata_explorer.py": {
+      "name": "yamupata_explorer.py",
+      "purpose": "Discovery and exploration",
+      "key_functions": [
+        {
+          "name": "main",
+          "args": [],
+          "docstring": "Main entry point"
+        },
+        {
+          "name": "_find_yamupata",
+          "args": [],
+          "docstring": "Dynamically find yamupata by searching common patterns"
+        },
+        {
+          "name": "explore",
+          "args": [],
+          "docstring": "Main exploration entry point"
+        },
+        {
+          "name": "_map_directory_structure",
+          "args": [],
+          "docstring": "Build tree of directory structure"
+        },
+        {
+          "name": "_discover_files",
+          "args": [],
+          "docstring": "Discover all files and basic metadata"
+        }
+      ],
+      "key_classes": [
+        {
+          "name": "DiscoveredSymbol",
+          "methods": [],
+          "docstring": "A discovered code symbol"
+        },
+        {
+          "name": "DiscoveredImport",
+          "methods": [],
+          "docstring": "A discovered import"
+        },
+        {
+          "name": "DiscoveredString",
+          "methods": [],
+          "docstring": "A discovered string literal that might be configuration"
+        }
+      ]
+    },
+    "/mnt/c/Users/moust/Documents/skin/platform/yamupata_understanding.py": {
+      "name": "yamupata_understanding.py",
+      "purpose": "Analysis and comprehension",
+      "key_functions": [],
+      "key_classes": []
+    },
+    "/mnt/c/Users/moust/Documents/skin/platform/finance/structures/sovereign_ppp.py": {
+      "name": "sovereign_ppp.py",
+      "purpose": null,
+      "key_functions": [],
+      "key_classes": []
+    },
+    "/mnt/c/Users/moust/Documents/skin/platform/finance/unconventional/sovereign_wealth.py": {
+      "name": "sovereign_wealth.py",
+      "purpose": null,
+      "key_functions": [],
+      "key_classes": []
+    },
+    "/mnt/c/Users/moust/Documents/skin/platform/scripts/curious_explorer.py": {
+      "name": "curious_explorer.py",
+      "purpose": "Discovery and exploration",
+      "key_functions": [
+        {
+          "name": "main",
+          "args": [],
+          "docstring": "Run the curious explorer."
+        },
+        {
+          "name": "explore",
+          "args": [],
+          "docstring": "Begin the journey of discovery."
+        },
+        {
+          "name": "discover_yamupata_files",
+          "args": [],
+          "docstring": "Find ALL YAMUPATA-related files without filtering."
+        },
+        {
+          "name": "read_and_understand",
+          "args": [],
+          "docstring": "Read every file and extract what it DOES, not what we expect."
+        },
+        {
+          "name": "extract_docstring",
+          "args": [
+            "content"
+          ],
+          "docstring": "Extract module/class/function docstrings."
+        }
+      ],
+      "key_classes": [
+        {
+          "name": "CuriousExplorer",
+          "methods": [
+            "__init__",
+            "explore",
+            "discover_yamupata_files",
+            "read_and_understand",
+            "extract_docstring"
+          ],
+          "docstring": "A curious explorer that discovers without bias.\nReads everything, infers patterns, builds understanding organically."
+        }
+      ]
+    },
+    "/mnt/c/Users/moust/Documents/skin/platform/finance/outputs/dashboard.py": {
+      "name": "dashboard.py",
+      "purpose": "Generate dashboard-ready outputs for UI.",
+      "key_functions": [
+        {
+          "name": "generate",
+          "args": [
+            "technical",
+            "cashflow",
+            "debt",
+            "equity",
+            "tax",
+            "labor_capital",
+            "environmental",
+            "sensitivity"
+          ],
+          "docstring": "Generate complete dashboard output."
+        },
+        {
+          "name": "_cashflow_to_csv",
+          "args": [
+            "cashflow"
+          ],
+          "docstring": "Generate CSV string of cashflows."
+        },
+        {
+          "name": "_debt_to_csv",
+          "args": [
+            "debt",
+            "years"
+          ],
+          "docstring": "Generate CSV string of debt schedule."
+        },
+        {
+          "name": "_tax_to_csv",
+          "args": [
+            "tax"
+          ],
+          "docstring": "Generate CSV string of tax revenue."
+        },
+        {
+          "name": "save",
+          "args": [
+            "dashboard",
+            "output_path"
+          ],
+          "docstring": "Save dashboard to JSON file."
+        }
+      ],
+      "key_classes": [
+        {
+          "name": "DashboardGenerator",
+          "methods": [
+            "__init__",
+            "generate",
+            "_cashflow_to_csv",
+            "_debt_to_csv",
+            "_tax_to_csv"
+          ],
+          "docstring": "Generate standardized dashboard output."
+        }
+      ]
+    },
+    "/mnt/c/Users/moust/Documents/skin/platform/finance/schemas/finance_inputs.py": {
+      "name": "finance_inputs.py",
+      "purpose": "Financial modeling",
+      "key_functions": [],
+      "key_classes": [
+        {
+          "name": "RevenueAssumptions",
+          "methods": [],
+          "docstring": "Revenue from energy sales."
+        },
+        {
+          "name": "CapexAssumptions",
+          "methods": [],
+          "docstring": "Capital expenditure."
+        },
+        {
+          "name": "OpexAssumptions",
+          "methods": [],
+          "docstring": "Operational expenditure."
+        }
+      ]
+    },
+    "/mnt/c/Users/moust/Documents/skin/platform/tests/integration/fixtures/create_test_data.py": {
+      "name": "create_test_data.py",
+      "purpose": "Create realistic test data for Namibia 50MW solar project.",
+      "key_functions": [
+        {
+          "name": "create_namibia_weather",
+          "args": [],
+          "docstring": "Create synthetic TMY data for Windhoek, Namibia (22.57\u00b0S, 17.08\u00b0E)."
+        },
+        {
+          "name": "create_assumption_bundle",
+          "args": [],
+          "docstring": "Create a complete assumption bundle for Namibia 50MW project."
+        },
+        {
+          "name": "create_finance_config",
+          "args": [],
+          "docstring": "Create finance configuration for Namibia project."
+        }
+      ],
+      "key_classes": []
+    }
+  },
+  "capabilities": {
+    "analyze": 2,
+    "discover": 3,
+    "explore": 2,
+    "import": 1,
+    "understand": 2
+  },
+  "patterns": {},
+  "integration_points": [
+    {
+      "type": "serialization",
+      "module": "curious_explorer.py",
+      "functions": [
+        "analyze_json_file"
+      ]
+    },
+    {
+      "type": "serialization",
+      "module": "dashboard.py",
+      "functions": [
+        "save"
+      ]
+    }
+  ]
+}

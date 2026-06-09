@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "files_analyzed": 9,
+    "modules_discovered": 9,
+    "capabilities_found": 5,
+    "integration_points": 2
+  },
+  "key_findings": [
+    {
+      "file": "yamupata_dynamic_discovery.json",
+      "purpose": "Dynamic discovery output - contains YAMUPATA findings",
+      "key_functions": []
+    },
+    {
+      "file": "yamupata_explorer.py",
+      "purpose": "Discovery and exploration",
+      "key_functions": [
+        "main",
+        "_find_yamupata",
+        "explore"
+      ]
+    },
+    {
+      "file": "yamupata_understanding.py",
+      "purpose": "Analysis and comprehension",
+      "key_functions": []
+    },
+    {
+      "file": "curious_explorer.py",
+      "purpose": "Discovery and exploration",
+      "key_functions": [
+        "main",
+        "explore",
+        "discover_yamupata_files"
+      ]
+    },
+    {
+      "file": "dashboard.py",
+      "purpose": "Generate dashboard-ready outputs for UI.",
+      "key_functions": [
+        "generate",
+        "_cashflow_to_csv",
+        "_debt_to_csv"
+      ]
+    },
+    {
+      "file": "finance_inputs.py",
+      "purpose": "Financial modeling",
+      "key_functions": []
+    },
+    {
+      "file": "create_test_data.py",
+      "purpose": "Create realistic test data for Namibia 50MW solar project.",
+      "key_functions": [
+        "create_namibia_weather",
+        "create_assumption_bundle",
+        "create_finance_config"
+      ]
+    }
+  ],
+  "recommendations": [
+    "YAMUPATA has existing discovery data. This can be directly consumed by SKIN."
+  ]
+}

@@ -1,0 +1,147 @@
+"""
+Canonical weather data schemas for SKIN.
+All sources normalized to this format.
+"""
+
+from datetime import datetime
+from typing import List, Optional, Dict, Literal
+from dataclasses import dataclass, field
+from enum import Enum
+
+
+class ValidationStatus(Enum):
+    PENDING = "PENDING"
+    PROVISIONAL = "PROVISIONAL"
+    CONFIDENT = "CONFIDENT"
+    DEGRADED = "DEGRADED"
+    CONFLICT = "CONFLICT"
+    BLOCKED = "BLOCKED"
+
+
+class QualityFlag(Enum):
+    HIGH_CONFIDENCE = "HIGH_CONFIDENCE"
+    MEDIUM_CONFIDENCE = "MEDIUM_CONFIDENCE"
+    LOW_CONFIDENCE = "LOW_CONFIDENCE"
+    PHYSICS_FAIL = "PHYSICS_FAIL"
+    OUTLIER_DETECTED = "OUTLIER_DETECTED"
+    SINGLE_SOURCE = "SINGLE_SOURCE"
+    INTERPOLATED = "INTERPOLATED"
+
+
+@dataclass
+class WeatherRecord:
+    """Single timestamp weather record."""
+    timestamp: datetime
+    ghi: float  # Global Horizontal Irradiance (W/m²)
+    dni: float  # Direct Normal Irradiance (W/m²)
+    dhi: float  # Diffuse Horizontal Irradiance (W/m²)
+    temp_air: float  # Air temperature (°C)
+    wind_speed: float  # Wind speed (m/s)
+    relative_humidity: Optional[float] = None
+    pressure: Optional[float] = None  # Atmospheric pressure (Pa)
+    
+    # Quality metadata
+    quality_flag: QualityFlag = QualityFlag.HIGH_CONFIDENCE
+    source_contributions: Dict[str, float] = field(default_factory=dict)
+    interpolation_used: bool = False
+    interpolation_method: Optional[str] = None
+
+
+@dataclass
+class SourceReliability:
+    """Dynamic reliability score for a weather source."""
+    source_name: str
+    base_trust: float  # 0-1
+    annual_cost_usd: float
+    latency_hours: int
+    spatial_resolution_m: int
+    temporal_resolution_min: int
+    best_for_regions: List[str]
+    
+    # Dynamic adjustments (learned over time)
+    historical_accuracy: float = 1.0
+    projects_validated: int = 0
+    last_validation: Optional[datetime] = None
+
+
+@dataclass
+class WeatherProvenance:
+    """Provenance metadata for weather dataset."""
+    sources_used: List[str]
+    consensus_confidence: float
+    validation_status: ValidationStatus
+    primary_source: str
+    cross_validated_at: Optional[datetime]
+    raw_data_hashes: Dict[str, str]
+    consensus_algorithm_version: str
+    validation_notes: List[str]
+    cryptographic_hash: Optional[str] = None  # For Gov tier
+
+
+@dataclass
+class WeatherDataset:
+    """Complete weather dataset for a location."""
+    location_id: str
+    latitude: float
+    longitude: float
+    elevation: float
+    timezone: str
+    start_date: datetime
+    end_date: datetime
+    interval_minutes: int
+    
+    records: List[WeatherRecord]
+    provenance: WeatherProvenance
+    
+    # Summary statistics
+    annual_ghi_mean: float = 0.0
+    annual_ghi_total: float = 0.0
+    clearness_index: float = 0.0
+    availability_percent: float = 100.0
+    
+    def __post_init__(self):
+        if self.records:
+            gh_values = [r.ghi for r in self.records]
+            self.annual_ghi_mean = sum(gh_values) / len(gh_values)
+            self.annual_ghi_total = sum(gh_values) * (self.interval_minutes / 60) / 1000  # kWh/m²
+
+
+# Source reliability registry
+SOURCE_RELIABILITY_REGISTRY = {
+    "Solargis": SourceReliability(
+        source_name="Solargis",
+        base_trust=0.98,
+        annual_cost_usd=5000,
+        latency_hours=24,
+        spatial_resolution_m=250,
+        temporal_resolution_min=15,
+        best_for_regions=["global", "bankable"]
+    ),
+    "NSRDB": SourceReliability(
+        source_name="NSRDB",
+        base_trust=0.92,
+        annual_cost_usd=0,
+        latency_hours=48,
+        spatial_resolution_m=4000,
+        temporal_resolution_min=30,
+        best_for_regions["USA", "Americas"]
+    ),
+    "PVGIS": SourceReliability(
+        source_name="PVGIS",
+        base_trust=0.88,
+        annual_cost_usd=0,
+        latency_hours=24,
+        spatial_resolution_m=5000,
+        temporal_resolution_min=60,
+        best_for_regions=["Europe", "Africa", "Asia"]
+    ),
+    "ERA5": SourceReliability(
+        source_name="ERA5",
+        base_trust=0.85,
+        annual_cost_usd=0,
+        latency_hours=72,
+        spatial_resolution_m=31000,
+        temporal_resolution_min=60,
+        best_for_regions=["global", "historical"]
+    ),
+}

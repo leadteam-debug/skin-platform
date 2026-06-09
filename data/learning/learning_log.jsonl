@@ -1,0 +1,11 @@
+{"timestamp": "2026-05-25T19:41:19.242797+00:00", "action": "lesson_recorded", "details": {"lesson_id": "lesson_e0046812", "user_id": "test_engineer"}}
+{"timestamp": "2026-05-25T19:41:19.247924+00:00", "action": "feedback_submitted", "details": {"feedback_id": "fb_c4001e7a", "target_type": "simulation", "rating": 5}}
+{"timestamp": "2026-05-25T19:41:19.253895+00:00", "action": "advice_requested", "details": {"agent": "SOLARA"}}
+{"timestamp": "2026-05-26T12:16:31.536257+00:00", "action": "lesson_recorded", "details": {"lesson_id": "lesson_adb813bf", "user_id": "test_engineer"}}
+{"timestamp": "2026-05-26T12:16:31.552205+00:00", "action": "feedback_submitted", "details": {"feedback_id": "fb_80abe81e", "target_type": "cad_design", "rating": 5}}
+{"timestamp": "2026-05-26T12:18:09.380998+00:00", "action": "lesson_recorded", "details": {"lesson_id": "lesson_035032c3", "user_id": "integration_test"}}
+{"timestamp": "2026-05-26T12:18:09.389437+00:00", "action": "feedback_submitted", "details": {"feedback_id": "fb_08adeaec", "target_type": "simulation", "rating": 5}}
+{"timestamp": "2026-05-26T12:20:04.491327+00:00", "action": "lesson_recorded", "details": {"lesson_id": "lesson_76947fa8", "user_id": "integration_test"}}
+{"timestamp": "2026-05-26T12:20:04.502338+00:00", "action": "feedback_submitted", "details": {"feedback_id": "fb_e1e16ab0", "target_type": "simulation", "rating": 5}}
+{"timestamp": "2026-05-26T12:20:42.673305+00:00", "action": "lesson_recorded", "details": {"lesson_id": "lesson_f7a0ab2b", "user_id": "integration_test"}}
+{"timestamp": "2026-05-26T12:20:42.680650+00:00", "action": "feedback_submitted", "details": {"feedback_id": "fb_2217e66b", "target_type": "simulation", "rating": 5}}
